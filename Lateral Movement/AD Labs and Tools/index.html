@@ -17,8 +17,11 @@
         <link rel="next" href="../../Memory%20Corruption/Exploitation%20-%20Appendix/">
       
       
+        
+      
+      
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.2.5">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
@@ -26,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.0e669242.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.85d0ee34.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -48,7 +51,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -57,12 +60,11 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function n(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],n("js",new Date),n("config","G-7FK5GG9NWX"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&n("event","search",{search_term:this.value})}),document$.subscribe(function(){var a=document.forms.feedback;if(void 0!==a)for(var e of a.querySelectorAll("[type=submit]"))e.addEventListener("click",function(e){e.preventDefault();var t=document.location.pathname,e=this.getAttribute("data-md-value");n("event","feedback",{page:t,data:e}),a.firstElementChild.disabled=!0;e=a.querySelector(".md-feedback__note [data-md-value='"+e+"']");e&&(e.hidden=!1)}),a.hidden=!1}),location$.subscribe(function(e){n("config","G-7FK5GG9NWX",{page_path:e.pathname})})});var e=document.createElement("script");e.async=!0,e.src="https://www.googletagmanager.com/gtag/js?id=G-7FK5GG9NWX",document.getElementById("__analytics").insertAdjacentElement("afterEnd",e)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-7FK5GG9NWX"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-7FK5GG9NWX",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-7FK5GG9NWX",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
-    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
   
 
-    
     
     
   </head>
@@ -75,7 +77,6 @@
     
     <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="orange" data-md-color-accent="indigo">
   
-    
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
@@ -106,7 +107,7 @@
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -129,26 +130,29 @@
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
       <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
       </nav>
       
@@ -156,7 +160,7 @@
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -167,6 +171,7 @@
     </div>
   </div>
 </div>
+      
     
     
   </nav>
@@ -209,13 +214,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../.." class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Home
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -225,6 +238,7 @@
     
       
       
+  
   
   
   
@@ -232,9 +246,16 @@
       <a href="../../Topics/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Topics
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -247,6 +268,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -254,16 +278,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
+          
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     1 - MITRE ATT&CK
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -272,7 +302,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            1 - MITRE ATT&CK
+            
+  
+    1 - MITRE ATT&CK
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -281,13 +315,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../MITRE%20ATTACK/ATTACK%20-%20MITRE/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     MITRE ATT&amp;CK
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -308,6 +350,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -315,16 +360,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
+          
           <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     2 - Hacking
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -333,7 +384,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
-            2 - Hacking
+            
+  
+    2 - Hacking
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -342,13 +397,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Hacking/Hacking%20Lab%20Setup/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Hacking Lab - Setup
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -359,6 +422,7 @@
             
               
                 
+  
   
   
   
@@ -366,9 +430,16 @@
       <a href="../../Hacking/Hacking%20Lab%20Tools/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Hacking Lab - Tools
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -382,13 +453,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Hacking/Metasploitable3%20demo/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Metasploitable3 Demo
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -409,6 +488,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -416,16 +498,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
+          
           <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     3 - Access Control
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -434,7 +522,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
-            3 - Access Control
+            
+  
+    3 - Access Control
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -443,13 +535,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Access%20Control/Access%20Control%20-%20Personal%20Notes/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Access Control - Personal Notes
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -460,6 +560,7 @@
             
               
                 
+  
   
   
   
@@ -467,9 +568,16 @@
       <a href="../../Access%20Control/Resources%20-%20Access%20Control/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Access Control - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -483,13 +591,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Access%20Control/Saltzer%20and%20Schroeder/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Saltzer and Schroeder Principles
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -510,6 +626,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -517,16 +636,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
+          
           <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     4 - Malware
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -535,7 +660,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
-            4 - Malware
+            
+  
+    4 - Malware
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -544,13 +673,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Malware/Execution%20and%20other%20tactics/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Execution and Other Tactics
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -561,6 +698,7 @@
             
               
                 
+  
   
   
   
@@ -568,9 +706,16 @@
       <a href="../../Malware/Initial%20Access/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Initial Access
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -584,13 +729,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Malware/Malware_Case_Studies/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Intrusions and Malware - Case studies
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -611,6 +764,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -618,16 +774,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
         
+          
           <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     5 - Detection
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -636,7 +798,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
-            5 - Detection
+            
+  
+    5 - Detection
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -645,13 +811,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Detection/Detection/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Detection
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -662,6 +836,7 @@
             
               
                 
+  
   
   
   
@@ -669,9 +844,16 @@
       <a href="../../Detection/Evasion/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Evasion
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -682,6 +864,7 @@
             
               
                 
+  
   
   
   
@@ -689,9 +872,16 @@
       <a href="../../Detection/Malware%20-%20Personal%20Notes/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Malware - Personal Notes
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -705,13 +895,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Detection/SIEM/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     SIEM / SOC / Log analysis
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -732,6 +930,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -739,16 +940,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
         
+          
           <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     6 - Passwords
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -757,7 +964,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
-            6 - Passwords
+            
+  
+    6 - Passwords
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -766,13 +977,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Passwords/Passwords/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Passwords
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -793,6 +1012,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -800,16 +1022,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
         
+          
           <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     7 - MFA
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -818,7 +1046,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
-            7 - MFA
+            
+  
+    7 - MFA
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -827,13 +1059,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../MFA/MFA/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Multifactor Authentication (MFA)
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -854,6 +1094,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -861,16 +1104,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
         
+          
           <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     8 - Authentication - NTLM Kerberos
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -879,7 +1128,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_10">
             <span class="md-nav__icon md-icon"></span>
-            8 - Authentication - NTLM Kerberos
+            
+  
+    8 - Authentication - NTLM Kerberos
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -888,13 +1141,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Authentication in Windows
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -917,6 +1178,9 @@
     
   
   
+  
+    
+    
     
     
     
@@ -924,16 +1188,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
         
+          
           <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     9 - Lateral Movement
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -942,7 +1212,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_11">
             <span class="md-nav__icon md-icon"></span>
-            9 - Lateral Movement
+            
+  
+    9 - Lateral Movement
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -951,13 +1225,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../AD%20Attack%20Paths/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     AD Attack Paths
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -971,6 +1253,7 @@
   
   
     
+  
   
   
     <li class="md-nav__item md-nav__item--active">
@@ -984,9 +1267,16 @@
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
+    
+  
     AD Attack Examples and Tools
+  
+
+    
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
@@ -995,9 +1285,16 @@
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     AD Attack Examples and Tools
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1019,14 +1316,22 @@
       
         <li class="md-nav__item">
   <a href="#attack-examples" class="md-nav__link">
-    Attack Examples
+    <span class="md-ellipsis">
+      
+        Attack Examples
+      
+    </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
   <a href="#offensive-tools" class="md-nav__link">
-    Offensive tools
+    <span class="md-ellipsis">
+      
+        Offensive tools
+      
+    </span>
   </a>
   
 </li>
@@ -1052,6 +1357,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1059,16 +1367,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
         
+          
           <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     10 - Memory Corruption
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1077,7 +1391,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_12">
             <span class="md-nav__icon md-icon"></span>
-            10 - Memory Corruption
+            
+  
+    10 - Memory Corruption
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1086,13 +1404,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Memory%20Corruption/Exploitation%20-%20Appendix/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Notes on binary exploitation
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1103,6 +1429,7 @@
             
               
                 
+  
   
   
   
@@ -1110,9 +1437,16 @@
       <a href="../../Memory%20Corruption/Memory%20Corruption%20-%20Case%20studies/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Memory corruption - Case studies
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1126,13 +1460,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Memory%20Corruption/Resources%20-%20Memory%20corruption_/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Memory Corruption
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1153,6 +1495,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1160,16 +1505,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
         
+          
           <label class="md-nav__link" for="__nav_13" id="__nav_13_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     11 - Vulnerabilities
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1178,7 +1529,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_13">
             <span class="md-nav__icon md-icon"></span>
-            11 - Vulnerabilities
+            
+  
+    11 - Vulnerabilities
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1187,13 +1542,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Vulnerabilities/Resources%20-%20Vulnerabilities%20Intro/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vulnerabilities Introduction - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1204,6 +1567,7 @@
             
               
                 
+  
   
   
   
@@ -1211,9 +1575,16 @@
       <a href="../../Vulnerabilities/Resources%20-%20Vulnerability%20Fundamentals/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vulnerability Fundamentals - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1224,6 +1595,7 @@
             
               
                 
+  
   
   
   
@@ -1231,9 +1603,16 @@
       <a href="../../Vulnerabilities/Resources%20-%20Vulnerability%20Management/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vulnerability Management - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1247,13 +1626,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Vulnerabilities/Vulnerability%20-%20Case%20studies/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vulnerabilities - Case Studies
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1274,6 +1661,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1281,16 +1671,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
         
+          
           <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     12 - Economics and Defense
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1299,7 +1695,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_14">
             <span class="md-nav__icon md-icon"></span>
-            12 - Economics and Defense
+            
+  
+    12 - Economics and Defense
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1308,13 +1708,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Economics%20and%20Defense/Attack%20Economics%20-%20Resources/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Attack Economics - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1325,6 +1733,7 @@
             
               
                 
+  
   
   
   
@@ -1332,9 +1741,16 @@
       <a href="../../Economics%20and%20Defense/Defense%20-%20Resources/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Defense - Resources
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1348,13 +1764,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Economics%20and%20Defense/Major%20Incidents%20-%20Resources/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     APPENDIX: A few major incidents
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1375,6 +1799,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1382,16 +1809,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_15" >
         
+          
           <label class="md-nav__link" for="__nav_15" id="__nav_15_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Labs
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1400,7 +1833,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_15">
             <span class="md-nav__icon md-icon"></span>
-            Labs
+            
+  
+    Labs
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1409,13 +1846,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Labs/Automated%20Malware%20Analysis/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Automated Malware Analysis
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1426,6 +1871,7 @@
             
               
                 
+  
   
   
   
@@ -1433,9 +1879,16 @@
       <a href="../../Labs/BURP/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     BURP
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1446,6 +1899,7 @@
             
               
                 
+  
   
   
   
@@ -1453,9 +1907,16 @@
       <a href="../../Labs/MITRE_ATTACK_Navigator/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     MITRE ATT&amp;CK NAVIGATOR.
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1466,6 +1927,7 @@
             
               
                 
+  
   
   
   
@@ -1473,9 +1935,16 @@
       <a href="../../Labs/OWASP%20Juice%20Shop/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     OWASP Juice Shop
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1489,13 +1958,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Labs/Vulnerable%20Platforms/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vulnerable Platforms
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1516,6 +1993,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1523,16 +2003,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_16" >
         
+          
           <label class="md-nav__link" for="__nav_16" id="__nav_16_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Student Projects
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1541,7 +2027,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_16_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_16">
             <span class="md-nav__icon md-icon"></span>
-            Student Projects
+            
+  
+    Student Projects
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1550,13 +2040,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Student%20Projects/2023-2024/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Student Projects (2023-2024)
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1567,6 +2065,7 @@
             
               
                 
+  
   
   
   
@@ -1574,9 +2073,16 @@
       <a href="../../Student%20Projects/2024-2025/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Student Projects (2024-2025)
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1590,13 +2096,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../Student%20Projects/Requirements/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Demo Requirements
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1617,6 +2131,9 @@
   
   
   
+  
+    
+    
     
     
     
@@ -1624,16 +2141,22 @@
       
         
         
-        
-        
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_17" >
         
+          
           <label class="md-nav__link" for="__nav_17" id="__nav_17_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     AI Publishing - Experiments
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1642,7 +2165,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_17_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_17">
             <span class="md-nav__icon md-icon"></span>
-            AI Publishing - Experiments
+            
+  
+    AI Publishing - Experiments
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1651,13 +2178,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../AI%20Publishing/AI%20Publishing/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Experiments in AI-assisted publishing
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1678,13 +2213,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../ChatGPT/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     ChatGPT
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1694,6 +2237,7 @@
     
       
       
+  
   
   
   
@@ -1701,9 +2245,16 @@
       <a href="../../Test/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Tests and Open Questions
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1716,13 +2267,21 @@
   
   
   
+  
     <li class="md-nav__item">
       <a href="../../list%20-%20material/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     List   material
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1758,14 +2317,22 @@
       
         <li class="md-nav__item">
   <a href="#attack-examples" class="md-nav__link">
-    Attack Examples
+    <span class="md-ellipsis">
+      
+        Attack Examples
+      
+    </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
   <a href="#offensive-tools" class="md-nav__link">
-    Offensive tools
+    <span class="md-ellipsis">
+      
+        Offensive tools
+      
+    </span>
   </a>
   
 </li>
@@ -1780,9 +2347,11 @@
           
           
             <div class="md-content" data-md-component="content">
+              
               <article class="md-content__inner md-typeset">
                 
                   
+
 
 
 <h1 id="ad-attack-examples-and-tools">AD Attack Examples and Tools</h1>
@@ -1845,6 +2414,13 @@ CME makes heavy use of the Impacket library for working with network protocols a
 </ul>
 
 
+
+
+
+
+
+
+
   
 
 
@@ -1855,6 +2431,7 @@ CME makes heavy use of the Impacket library for working with network protocols a
             </div>
           
           
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
       </main>
@@ -1882,10 +2459,74 @@ CME makes heavy use of the Impacket library for working with network protocols a
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-    <script id="__config" type="application/json">{"base": "../..", "features": ["search.suggest", "search.highlight", "navigation.instant", "navigation.tracking"], "search": "../../assets/javascripts/workers/search.dfff1995.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+  
+
+
+<h4>Cookie consent</h4>
+<p>Utilizziamo i cookie per misurare l'efficacia della documentazione.</p>
+<input class="md-toggle" type="checkbox" id="__settings" >
+<div class="md-consent__settings">
+  <ul class="task-list">
     
     
-      <script src="../../assets/javascripts/bundle.78eede0e.min.js"></script>
+    
+      
+    
+    
+      
+        
+  
+  
+    
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" >
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Accept</button>
+    
+    
+    
+  
+    
+    
+    
+      <label class="md-button" for="__settings">Manage settings</label>
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["search.suggest", "search.highlight", "navigation.instant", "navigation.tracking"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
