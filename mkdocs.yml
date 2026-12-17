@@ -1,0 +1,43 @@
+site_url: https://bartolialberto.github.io/CybersecurityCourse/
+site_name: Cybersecurity Course - University of Trieste
+
+extra:
+  analytics:
+    provider: google
+    property: G-7FK5GG9NWX
+  homepage: https://bartoli.inginf.units.it
+  consent:
+    title: Cookie consent
+    description: >-
+      Utilizziamo i cookie per misurare l'efficacia della documentazione.
+    cookies:
+      analytics:
+        name: Google Analytics
+        checked: false  # Di default disattivato finché l'utente non accetta
+
+plugins:
+  - search
+  - awesome-pages
+  - autolinks
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: orange
+  logo:
+    bernabeu small.png
+  features:
+    - search.suggest
+    - search.highlight
+    - navigation.instant
+    - navigation.tracking
