@@ -1371,17 +1371,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#lateral-movement" class="md-nav__link">
+  <a href="#advanced-lateral-movement" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lateral Movement
+        Advanced Lateral Movement
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Advanced Lateral Movement">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#discovery" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1430,8 +1431,36 @@
     </nav>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#credentials-in-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Credentials in Memory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced-persistence-privilege-escalation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced Persistence - Privilege Escalation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced Persistence - Privilege Escalation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#ad-attack-paths_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1440,8 +1469,7 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="AD Attack paths">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#certified-pre-owned" class="md-nav__link">
@@ -2511,17 +2539,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#lateral-movement" class="md-nav__link">
+  <a href="#advanced-lateral-movement" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lateral Movement
+        Advanced Lateral Movement
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Advanced Lateral Movement">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#discovery" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2570,8 +2599,36 @@
     </nav>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#credentials-in-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Credentials in Memory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced-persistence-privilege-escalation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced Persistence - Privilege Escalation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced Persistence - Privilege Escalation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#ad-attack-paths_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2580,8 +2637,7 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="AD Attack paths">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#certified-pre-owned" class="md-nav__link">
@@ -2661,7 +2717,7 @@
 
 
 <h1 id="ad-attack-paths">AD Attack Paths</h1>
-<h2 id="lateral-movement">Lateral Movement</h2>
+<h2 id="advanced-lateral-movement">Advanced Lateral Movement</h2>
 <ul>
 <li><a href="https://posts.specterops.io/offensive-lateral-movement-1744ae62b14f#:~:text=Lateral%20movement%20is%20the%20process%20of%20moving%20from%20one%20compromised,which%20would%20return%20a%20beacon.">Offensive Lateral Movement</a> The difficulty with lateral movement is doing it with good operational security (OpSec) which means generating the least amount of logs as possible, or generating logs that look normal. The purpose of this blog post is to not only <em>show the techniques</em>, but to <em>show what is happening under the hood</em> and any high-level indicators associated with them.</li>
 <li>
@@ -2676,16 +2732,15 @@
 <li>
 <p><a href="https://www.akamai.com/blog/security-research/linux-lateral-movement-more-than-ssh#file-transfer">The L in Linux Stands for Lateral Movement</a> Only one protocol comes to mind — SSH. In this blog post, we’ll look at other protocols in Linux that can be used to achieve (or to help achieve) lateral movement.</p>
 </li>
-<li><a href="https://learn.microsoft.com/en-us/windows-server/identity/securing-privileged-access/reference-tools-logon-types">Administrative tools and logon types</a> A nightmare of variant and details. Practically important for understanding which network operations leave credentials in memory of the remote node.</li>
 </ul>
-<h2 id="discovery">Discovery</h2>
+<h3 id="discovery">Discovery</h3>
 <p>The <a href="https://attack.mitre.org/tactics/TA0007/">Discovery Tactic</a> is almost always used in conjunction with Lateral Movement.</p>
 <p>Discovery is often called <em>enumeration</em>.</p>
-<h3 id="tools-for-windows-machines">Tools for Windows machines</h3>
+<h4 id="tools-for-windows-machines">Tools for Windows machines</h4>
 <ul>
 <li><a href="https://juggernaut-sec.com/manual-enumeration/">Manual Enumeration – Juggernaut Pentesting Academy</a> Basic commands for user enumeration, system enumeration, software enumeration, network enumeration, anti-virus and firewall enumeration.</li>
 </ul>
-<h3 id="bloodhound">Bloodhound</h3>
+<h4 id="bloodhound">Bloodhound</h4>
 <p>"The" Discovery tool for Windows Active Directory: a game changer.</p>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=z8thoG7gPd0">Here Be Dragons The Unexplored Land of Active Directory ACLs</a> The original 45-minutes video at DerbyCon 2017 that introduced this tool.</li>
@@ -2716,7 +2771,7 @@ Parse Vulnerability Scanners reports and enrich host nodes with information abou
 <li><a href="https://github.com/lkarlslund/Adalanche">Adalanche</a> </li>
 <li><a href="https://labs.lares.com/introducing-slinkycat/">Introducing Slinky Cat - Living off the AD Land</a> Help security and IT teams reduce their AD exposures and uncover quick wins and fixes designed for pen-testers and defenders alike.</li>
 </ul>
-<h3 id="other-tools-for-active-directory-environments">Other tools for Active Directory environments</h3>
+<h4 id="other-tools-for-active-directory-environments">Other tools for Active Directory environments</h4>
 <ul>
 <li><a href="https://www.politoinc.com/post/ldap-queries-for-offensive-and-defensive-operations">LDAP Queries for Offensive and Defensive Operations</a> Basic queries for targeted Active Directory information gathering used in penetration testing (“low and slow” approach without BloodHound).</li>
 <li><a href="https://infosecwriteups.com/user-enumeration-techniques-and-tactics-in-an-active-directory-pentesting-engagement-c634bf241017">User Enumeration Techniques and Tactics In an Active Directory Pentesting Engagement</a> A blog post describing several techniques for finding valid accounts in Active Directory.</li>
@@ -2724,7 +2779,12 @@ Parse Vulnerability Scanners reports and enrich host nodes with information abou
 <li><a href="https://labs.lares.com/introducing-scraping-kit/">Scraping kit</a> Tools for scraping services, domain controllers, Outlook email client based on a provided list of keywords.</li>
 <li><a href="https://adsecurity.org/?p=4115">There’s Something About Service Accounts Discover (SPN scanning)</a> Without port scanning.</li>
 </ul>
-<h2 id="ad-attack-paths_1">AD Attack paths</h2>
+<h2 id="credentials-in-memory">Credentials in Memory</h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/windows-server/identity/securing-privileged-access/reference-tools-logon-types">Administrative tools and logon types</a> A nightmare of variant and details. Practically important for understanding which network operations leave credentials in memory of the remote node.</li>
+</ul>
+<h2 id="advanced-persistence-privilege-escalation">Advanced Persistence - Privilege Escalation</h2>
+<h3 id="ad-attack-paths_1">AD Attack paths</h3>
 <p>This is a huge topic.</p>
 <ul>
 <li><a href="https://labs.lares.com/securing-active-directory-via-acls/">The Phantom Menace: Exposing hidden risks through ACLs in Active Directory (Part 1)</a> An excellent and concise description of ACLs in Active Directory (starting from what a Securable Object is) from an offensive point of view.</li>

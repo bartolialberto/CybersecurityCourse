@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 17 Dec 2026 15:55:00 -0000</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 15:55:00 -0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 16:52:02 -0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:52:02 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -32,21 +32,21 @@
     
     
     <item>
-      <title>Topics</title>
+      <title>Resources</title>
       
       
       
       
-      <description>&lt;h2&gt;Topics:&lt;/h2&gt;
-&lt;h3&gt;MITRE ATT&amp;amp;CK&lt;/h3&gt;
-&lt;p&gt;Attack motivations - MITRE ATT&amp;amp;CK - A few words on other target categories - Understanding MITRE ATT&amp;amp;CK&lt;/p&gt;
-&lt;h3&gt;Malware&lt;/h3&gt;
-&lt;p&gt;Malware ...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Topics/</link>
-      <pubDate>Thu, 17 Dec 2026 16:54:56 +0100</pubDate>
+      <description>&lt;h1&gt;Access Control - Resources&lt;/h1&gt;
+&lt;h2&gt;Access Control: O.S.&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[How can a process read the memory of another process?](https://chatgpt.com/share/67c82d15-8564-800a...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Topics/</guid>
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/</guid>
       
     </item>
     
@@ -62,226 +62,10 @@
 The complete red team guid...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/</link>
-      <pubDate>Thu, 17 Dec 2026 16:54:56 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Recent updates</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Recent updates&lt;/h1&gt;
-&lt;p&gt;The pages of this site that changed most recently. The list is generated
-automatically from the revision history, so it reflects actual edi...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Recent%20updates/</link>
-      <pubDate>Thu, 17 Dec 2026 15:24:13 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Recent%20updates/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Experiments in AI-assisted publishing</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Experiments in AI-assisted publishing&lt;/h1&gt;
-&lt;p&gt;I am using &lt;a href=&#34;https://notebooklm.google.com/&#34;&gt;NotebookLM&lt;/a&gt; more and more, for various tasks related to teaching and res...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/AI%20Publishing/</link>
-      <pubDate>Thu, 17 Dec 2026 15:20:12 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/AI%20Publishing/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Home</title>
-      
-      
-      
-      
-      <description>&lt;h2&gt;About this Course&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Look&lt;/strong&gt; at this [very concise description](https://docs.google.com/presentation/d/1XXUMTCk8gDkflHa5pQNrWbDpElZLLX0t1apX9d3FDFc/edit?us...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/</guid>
-      
-    </item>
-    
-    <item>
-      <title>ChatGPT</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;ChatGPT&lt;/h1&gt;
-&lt;p&gt;On this page I use the term ChatGPT as an alias for any Large Language Model (LLM) out there, including Gemini, Claude, DeepSeek and so on. &lt;/p&gt;
-&lt;h2&gt;&#34;...&lt;/h2&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/ChatGPT/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/ChatGPT/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Tests and Open Questions</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Tests and Open Questions&lt;/h1&gt;
-&lt;p&gt;You can find below a set of anonymous Google Forms on a subset of the topics of this course.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;em&gt;&#34;Quiz&#34;&lt;/em&gt; are multiple-choice ques...&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Test/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Test/</guid>
-      
-    </item>
-    
-    <item>
-      <title>List   material</title>
-      
-      
-      
-      
-      <description>&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSduUwv-sE0mNKJW4BeqqzfCzaT9epe6L9aZ_vsnbWySlqbjVQ/viewform&#34;&gt;115 - MITRE - Open questions.gform&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;[115 - MITRE -...&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/list%20-%20material/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/list%20-%20material/</guid>
-      
-    </item>
-    
-    <item>
-      <title>AI-assisted Coding</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;AI-assisted Coding&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;WARNING: generated automatically and then checked by me (as clarified &lt;a href=&#34;AI%20Publishing.md&#34;&gt;here&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;1. The Disconnect: Anecdotal P...&lt;/h2&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/AI-assisted%20coding/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/AI-assisted%20coding/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Agents of Chaos</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Agents of Chaos&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;WARNING: generated automatically and then checked by me (as clarified &lt;a href=&#34;AI%20Publishing.md&#34;&gt;here&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;This briefing document synthesizes th...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/Agents%20of%20Chaos/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/Agents%20of%20Chaos/</guid>
-      
-    </item>
-    
-    <item>
-      <title>The &#34;Clinejection&#34; AI-Powered Supply Chain Attack</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;The &#34;Clinejection&#34; AI-Powered Supply Chain Attack&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;WARNING: generated automatically and then checked by me (as clarified &lt;a href=&#34;AI%20Publishing.md&#34;&gt;here&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;...&lt;/h2&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/Clinejection/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/AI%20Publishing/Clinejection/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Extra - Personal notes</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Access Control - Personal Notes&lt;/h1&gt;
-&lt;h2&gt;Access Control in Cloud Services&lt;/h2&gt;
-&lt;p&gt;The following notes apply to the main cloud services: Amazon AWS, Microsoft Azure, Go...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Access%20Control%20-%20Personal%20Notes/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Access%20Control%20-%20Personal%20Notes/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Resources</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Access Control - Resources&lt;/h1&gt;
-&lt;h2&gt;Access Control and ACL&lt;/h2&gt;
-&lt;h3&gt;Linux&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/linux/&#34;&gt;Baeldung Linux Guides&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;[Setting Permissions ...&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Extra - Saltzer and Schroeder principles</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Saltzer and Schroeder Principles&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.cs.virginia.edu/~evans/cs551/saltzer/&#34;&gt;The Protection of Information in Computer Systems.&lt;/a&gt; _Saltzer and Schr...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Saltzer%20and%20Schroeder/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Saltzer%20and%20Schroeder/</guid>
       
     </item>
     
@@ -292,13 +76,13 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Authentication in Windows&lt;/h1&gt;
-&lt;h2&gt;Windows Protocols&lt;/h2&gt;
+&lt;h2&gt;Windows Active Directory: Accounts&lt;/h2&gt;
 &lt;h3&gt;Protocol Specifications&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Microsoft [specification](https://learn.microsoft.com/en-us/openspecs/main/...&lt;/li&gt;
+&lt;li&gt;Microsoft [specification](https://learn.microsoft.com/en-u...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/</guid>
@@ -312,12 +96,13 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Detection&lt;/h1&gt;
-&lt;h2&gt;Malware analysis platforms&lt;/h2&gt;
+&lt;h2&gt;Detection Fundamentals&lt;/h2&gt;
+&lt;h3&gt;AV / EDR (Antivirus / Endpoint Detection and Response)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://tria.ge/&#34;&gt;Triage&lt;/a&gt; Analyze malware samples free. A state-of-the–art malware analysis sandbox, with all ...&lt;/li&gt;
+&lt;li&gt;[AntiViruses under the microscope: A hands-on perspecti...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/Detection/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Detection/Detection/</guid>
@@ -336,27 +121,10 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
 &lt;li&gt;[Advisory on New Endpoint Detection and Response (EDR) Killer Tool Used by Multiple Ransomware Groups](https:...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/Evasion/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Detection/Evasion/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Extra - Malware analysis notes</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Malware - Personal Notes&lt;/h1&gt;
-&lt;h2&gt;Windows Executables&lt;/h2&gt;
-&lt;p&gt;Windows executables are called &lt;em&gt;PE files&lt;/em&gt; and their format conforms to PE/COFF (Portable Executables / Co...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/Malware%20-%20Personal%20Notes/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Detection/Malware%20-%20Personal%20Notes/</guid>
       
     </item>
     
@@ -367,12 +135,13 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;SIEM / SOC / Log analysis&lt;/h1&gt;
-&lt;h2&gt;SIEM/SOC&lt;/h2&gt;
+&lt;h2&gt;Attack Detection: SIEM&lt;/h2&gt;
+&lt;h3&gt;Log analysis&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;[99% False Positives: A Qualitative Study of SOC Analysts&#39; Perspectives on Security Alarms](https://www.usenix.or...&lt;/li&gt;
+&lt;li&gt;[Events to Monitor (Microsoft Active Directory)](https://learn.microsoft.com/en-u...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/SIEM/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Detection/SIEM/</guid>
@@ -386,13 +155,263 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Attack Economics - Resources&lt;/h1&gt;
-&lt;h2&gt;Automated Attacks&lt;/h2&gt;
-&lt;p&gt;Also search for &#34;worms&#34; in this website: two major events hit the Internet in 2001, more than 20 years ...&lt;/p&gt;</description>
+&lt;h2&gt;Attack Economics and Attack Categories&lt;/h2&gt;
+&lt;h3&gt;Automated Attacks&lt;/h3&gt;
+&lt;p&gt;Also search for &#34;worms&#34; in this website: two major events h...&lt;/p&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Defense</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Defense - Resources&lt;/h1&gt;
+&lt;h2&gt;Strategic Framework: Defender Mindset&lt;/h2&gt;
+&lt;h3&gt;Defense Frameworks&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://next.d3fend.mitre.org/&#34;&gt;MITRE D3FEND&lt;/a&gt;
+A knowledge graph o...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Lab - Metasploitable3 demo</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Metasploitable3 Demo&lt;/h1&gt;
+&lt;h2&gt;Demo 1: Exploit injection (EternalBlue)&lt;/h2&gt;
+&lt;h3&gt;Discovery&lt;/h3&gt;
+&lt;p&gt;You are on your attacking machine. First of all you need to find the IP ad...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Hacking/Metasploitable3%20demo/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Hacking/Metasploitable3%20demo/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - AD attack paths</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;AD Attack Paths&lt;/h1&gt;
+&lt;h2&gt;Advanced Lateral Movement&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Offensive Lateral Movement](https://posts.specterops.io/offensive-lateral-movement-1744ae62b14f#:~:text=L...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Lateral%20Movement/AD%20Attack%20Paths/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Lateral%20Movement/AD%20Attack%20Paths/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Multifactor Authentication (MFA)&lt;/h1&gt;
+&lt;h2&gt;MFA: Multifactor Authentication&lt;/h2&gt;
+&lt;h3&gt;Why MFA&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[All your creds are belong to us!](https://techcommunity.microsoft.com/...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/MFA/MFA/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/MFA/MFA/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;MITRE ATT&amp;amp;CK&lt;/h1&gt;
+&lt;h2&gt;Attack motivations&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://eurepoc.eu/&#34;&gt;European Repository of Cyber Incidents (EuRepoC)&lt;/a&gt; &lt;em&gt;Daily&lt;/em&gt; updated database of cyber incidents ...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/MITRE%20ATTACK/ATTACK%20-%20MITRE/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/MITRE%20ATTACK/ATTACK%20-%20MITRE/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Execution and infection</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Execution and Other Tactics&lt;/h1&gt;
+&lt;h2&gt;Reverse shells&lt;/h2&gt;
+&lt;p&gt;This is a &#34;concept&#34; not mapped easily on MITRE ATT&amp;amp;CK Techniques. Essentially, it is a specific form of mal...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Case studies - Intrusions and malware</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Intrusions and Malware - Case studies&lt;/h1&gt;
+&lt;p&gt;This topic would deserve a full encyclopedia and is close to impossible to maintain. Just very few examples below, s...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Malware/Malware_Case_Studies/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Malware/Malware_Case_Studies/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Memory Corruption&lt;/h1&gt;
+&lt;h2&gt;Memory corruption&lt;/h2&gt;
+&lt;h3&gt;Abandon C and C++!&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[The Urgent Need for Memory Safety in Software Products](https://www.cisa.gov/news-event...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Passwords&lt;/h1&gt;
+&lt;h2&gt;Password-based Attacks&lt;/h2&gt;
+&lt;h3&gt;MITRE ATT&amp;amp;CK main tactics&lt;/h3&gt;
+&lt;p&gt;Based on the flow of the lecture.&lt;/p&gt;
+&lt;p&gt;Plaintext:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[Input Capture](https://attack.mitre....&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Passwords/Passwords/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Passwords/Passwords/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Introduction, CVE and exploits</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Vulnerabilities Introduction - Resources&lt;/h1&gt;
+&lt;h2&gt;Vulnerabilities: Introduction&lt;/h2&gt;
+&lt;h3&gt;Statistics and Analyses&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[2023 CVE Data Review](https://jerrygamblin.com...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerabilities%20Intro/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerabilities%20Intro/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Testing and fundamental issues</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Vulnerability Fundamentals - Resources&lt;/h1&gt;
+&lt;h2&gt;Cybersecurity Testing Fundamentals&lt;/h2&gt;
+&lt;h3&gt;Fundamental Issues&lt;/h3&gt;
+&lt;p&gt;These essays, all by respected technologists or rese...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerability%20Fundamentals/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerability%20Fundamentals/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Lifecycle and management</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Vulnerability Management - Resources&lt;/h1&gt;
+&lt;h2&gt;Vulnerability Lifecycle&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;[Microsoft Security Update Guide](https://msrc.microsoft.com/update-guide/vulnerability...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerability%20Management/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Resources%20-%20Vulnerability%20Management/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Case studies</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Vulnerabilities - Case Studies&lt;/h1&gt;
+&lt;h2&gt;Vulnerabilities: Important Case Studies&lt;/h2&gt;
+&lt;h3&gt;PaloAlto Networks (CVE-2024-3400)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Analysis by Rapid7](https://attackerk...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Vulnerability%20-%20Case%20studies/</link>
+      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Vulnerabilities/Vulnerability%20-%20Case%20studies/</guid>
       
     </item>
     

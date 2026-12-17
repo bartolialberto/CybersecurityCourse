@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 17 Dec 2026 15:55:00 -0000</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 15:55:00 -0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 16:52:02 -0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:52:02 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -251,15 +251,9 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Access Control - Resources&lt;/h1&gt;
-&lt;h2&gt;Access Control and ACL&lt;/h2&gt;
-&lt;h3&gt;Linux&lt;/h3&gt;
+&lt;h2&gt;Access Control: O.S.&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.baeldung.com/linux/&#34;&gt;Baeldung Linux Guides&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;[Setting Permissions ...&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
+&lt;li&gt;[How can a process read the memory of another process?](https://chatgpt.com/share/67c82d15-8564-800a...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
@@ -292,10 +286,10 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Authentication in Windows&lt;/h1&gt;
-&lt;h2&gt;Windows Protocols&lt;/h2&gt;
+&lt;h2&gt;Windows Active Directory: Accounts&lt;/h2&gt;
 &lt;h3&gt;Protocol Specifications&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Microsoft [specification](https://learn.microsoft.com/en-us/openspecs/main/...&lt;/li&gt;
+&lt;li&gt;Microsoft [specification](https://learn.microsoft.com/en-u...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
@@ -312,9 +306,10 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Detection&lt;/h1&gt;
-&lt;h2&gt;Malware analysis platforms&lt;/h2&gt;
+&lt;h2&gt;Detection Fundamentals&lt;/h2&gt;
+&lt;h3&gt;AV / EDR (Antivirus / Endpoint Detection and Response)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://tria.ge/&#34;&gt;Triage&lt;/a&gt; Analyze malware samples free. A state-of-the–art malware analysis sandbox, with all ...&lt;/li&gt;
+&lt;li&gt;[AntiViruses under the microscope: A hands-on perspecti...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/Detection/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
@@ -367,9 +362,10 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;SIEM / SOC / Log analysis&lt;/h1&gt;
-&lt;h2&gt;SIEM/SOC&lt;/h2&gt;
+&lt;h2&gt;Attack Detection: SIEM&lt;/h2&gt;
+&lt;h3&gt;Log analysis&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;[99% False Positives: A Qualitative Study of SOC Analysts&#39; Perspectives on Security Alarms](https://www.usenix.or...&lt;/li&gt;
+&lt;li&gt;[Events to Monitor (Microsoft Active Directory)](https://learn.microsoft.com/en-u...&lt;/li&gt;
 &lt;/ul&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Detection/SIEM/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
@@ -386,8 +382,9 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       <description>&lt;h1&gt;Attack Economics - Resources&lt;/h1&gt;
-&lt;h2&gt;Automated Attacks&lt;/h2&gt;
-&lt;p&gt;Also search for &#34;worms&#34; in this website: two major events hit the Internet in 2001, more than 20 years ...&lt;/p&gt;</description>
+&lt;h2&gt;Attack Economics and Attack Categories&lt;/h2&gt;
+&lt;h3&gt;Automated Attacks&lt;/h3&gt;
+&lt;p&gt;Also search for &#34;worms&#34; in this website: two major events h...&lt;/p&gt;</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_created.xml">Cybersecurity Course - University of Trieste</source>
