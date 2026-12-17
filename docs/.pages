@@ -1,6 +1,7 @@
 nav:
     - index.md
     - Topics.md
+    - Recent updates.md
     - '1 - MITRE ATT&CK': MITRE ATTACK
     - '2 - Hacking': Hacking
     - '3 - Access Control': Access Control

@@ -15,10 +15,24 @@ extra:
         name: Google Analytics
         checked: false  # Di default disattivato finché l'utente non accetta
 
+hooks:
+  - hooks/recent_changes.py
+
 plugins:
   - search
   - awesome-pages
   - autolinks
+  # RSS and JSON feeds. Dates come from the git history.
+  # default_timezone must match the local time of the commits:
+  # the plugin converts git timestamps with datetime.fromtimestamp(),
+  # which returns local time, then labels it with this value.
+  - rss:
+      date_from_meta:
+        default_timezone: Europe/Rome
+      feed_title: "Cybersecurity Course - University of Trieste"
+      feed_description: "Updates to the course material"
+      length: 20
+      pretty_print: true
 
 markdown_extensions:
   - pymdownx.highlight:
