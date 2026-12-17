@@ -10,6 +10,6 @@ I have decided to start sharing some of these reports publicly. I think some of 
 
 I am publishing them in this website because it is easier.
 
-- [AI-assisted coding](AI-assisted%20coding.md) Selection of highly insightful analyses of the state of LLM-assisted coding (March 2026)
+- [AI-assisted coding](AI-assisted coding.md) Selection of highly insightful analyses of the state of LLM-assisted coding (March 2026)
 - [Agents of Chaos](Agents of Chaos.md) An exploratory red-teaming study concerning autonomous language-model-powered agents. The study involved deploying agents in a live laboratory environment with persistent memory, email access, Discord communication, and system-level tool execution to identify emergent failure modes (February 2026).
 - [The "Clinejection" AI-Powered Supply Chain Attack](Clinejection.md) For eight hours, every developer who installed or updated Cline got OpenClaw - a separate AI agent with full system access - installed globally on their machine without consent. Approximately 4,000 downloads occurred before the package was pulled1. The interesting part is not the payload. It is how the attacker got the npm token in the first place: by injecting a prompt into a GitHub issue title, which an AI triage bot read, interpreted as an instruction, and executed. (March 2026)
