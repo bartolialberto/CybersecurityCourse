@@ -3,17 +3,18 @@ nav:
     - Topics.md
     - Recent updates.md
     - '1 - MITRE ATT&CK': MITRE ATTACK
-    - '2 - Hacking': Hacking
-    - '3 - Access Control': Access Control
-    - '4 - Malware': Malware
-    - '5 - Detection': Detection
-    - '6 - Passwords': Passwords
-    - '7 - MFA': MFA
-    - '8 - Authentication - NTLM Kerberos': Authentication - NTLM Kerberos
-    - '9 - Lateral Movement': Lateral Movement
-    - '10 - Memory Corruption': Memory Corruption
+    - '2 - Malware': Malware
+    - '3 - Hacking': Hacking
+    - '4 - Access Control': Access Control
+    - '5 - Attack Techniques': Attack Techniques
+    - '6 - Detection': Detection
+    - '7 - Passwords': Passwords
+    - '8 - MFA': MFA
+    - '9 - Authentication - NTLM Kerberos': Authentication - NTLM Kerberos
+    - '10 - Lateral Movement': Lateral Movement
     - '11 - Vulnerabilities': Vulnerabilities
-    - '12 - Economics and Defense': Economics and Defense
+    - '12 - Memory Corruption': Memory Corruption
+    - '13 - Economics and Defense': Economics and Defense
     - 'Labs': Labs
     - 'Student Projects': Student Projects
     - 'AI Publishing - Experiments': AI Publishing

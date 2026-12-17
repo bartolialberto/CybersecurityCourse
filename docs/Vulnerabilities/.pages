@@ -1,0 +1,5 @@
+nav:
+  - Case studies: Vulnerability - Case studies.md
+  - Resources - Introduction, CVE and exploits: Resources - Vulnerabilities Intro.md
+  - Resources - Lifecycle and management: Resources - Vulnerability Management.md
+  - Resources - Testing and fundamental issues: Resources - Vulnerability Fundamentals.md

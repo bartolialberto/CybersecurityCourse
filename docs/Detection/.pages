@@ -1,0 +1,5 @@
+nav:
+  - Resources: Detection.md
+  - Resources - SIEM and log analysis: SIEM.md
+  - Resources - Evasion: Evasion.md
+  - Extra - Malware analysis notes: Malware - Personal Notes.md
