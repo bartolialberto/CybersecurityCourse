@@ -9,6 +9,17 @@
     "language": "en",
     "items": [
         {
+            "id": "https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/",
+            "url": "https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/",
+            "title": "Resources - Initial access",
+            "content_html": "<h1>Initial Access</h1>\n<ul>\n<li><a href=\"https://0xdbgman.github.io/posts/initial-access-the-art-of-getting-in/\">Initial Access The Art of Getting In</a>\nThe complete red team guid...</li>\n</ul>",
+            "image": null,
+            "date_modified": "2026-12-17T16:54:56+01:00",
+            "date_published": "2026-12-17T16:54:56+01:00",
+            "authors": [],
+            "tags": null
+        },
+        {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Recent%20updates/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Recent%20updates/",
             "title": "Recent updates",
@@ -56,9 +67,9 @@
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Topics/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Topics/",
             "title": "Topics",
-            "content_html": "<h2>Topics:</h2>\n<h3>MITRE Attack -  ICS individuals</h3>\n<h3>Access Control</h3>\n<p>Security Policy - O.S. Protection (in a nutshell) - Principle of Least Privilege - Te...</p>",
+            "content_html": "<h2>Topics:</h2>\n<h3>MITRE ATT&amp;CK</h3>\n<p>Attack motivations - MITRE ATT&amp;CK - A few words on other target categories - Understanding MITRE ATT&amp;CK</p>\n<h3>Malware</h3>\n<p>Malware ...</p>",
             "image": null,
-            "date_modified": "2026-12-17T15:15:58+01:00",
+            "date_modified": "2026-12-17T16:54:56+01:00",
             "date_published": "2026-12-17T15:15:58+01:00",
             "authors": [],
             "tags": null
@@ -121,7 +132,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Access%20Control%20-%20Personal%20Notes/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Access%20Control%20-%20Personal%20Notes/",
-            "title": "Access Control - Personal Notes",
+            "title": "Extra - Personal notes",
             "content_html": "<h1>Access Control - Personal Notes</h1>\n<h2>Access Control in Cloud Services</h2>\n<p>The following notes apply to the main cloud services: Amazon AWS, Microsoft Azure, Go...</p>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -132,7 +143,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Resources%20-%20Access%20Control/",
-            "title": "Access Control - Resources",
+            "title": "Resources",
             "content_html": "<h1>Access Control - Resources</h1>\n<h2>Access Control and ACL</h2>\n<h3>Linux</h3>\n<ul>\n<li>\n<p><a href=\"https://www.baeldung.com/linux/\">Baeldung Linux Guides</a></p>\n<ul>\n<li>[Setting Permissions ...</li>\n</ul>\n</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -143,7 +154,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Saltzer%20and%20Schroeder/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Access%20Control/Saltzer%20and%20Schroeder/",
-            "title": "Saltzer and Schroeder Principles",
+            "title": "Extra - Saltzer and Schroeder principles",
             "content_html": "<h1>Saltzer and Schroeder Principles</h1>\n<p><a href=\"https://www.cs.virginia.edu/~evans/cs551/saltzer/\">The Protection of Information in Computer Systems.</a> _Saltzer and Schr...</p>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -154,7 +165,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Authentication%20-%20NTLM%20Kerberos/Authentication%20-%20Windows/",
-            "title": "Authentication in Windows",
+            "title": "Resources",
             "content_html": "<h1>Authentication in Windows</h1>\n<h2>Windows Protocols</h2>\n<h3>Protocol Specifications</h3>\n<ul>\n<li>Microsoft [specification](https://learn.microsoft.com/en-us/openspecs/main/...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -165,7 +176,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Detection/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Detection/",
-            "title": "Detection",
+            "title": "Resources",
             "content_html": "<h1>Detection</h1>\n<h2>Malware analysis platforms</h2>\n<ul>\n<li><a href=\"https://tria.ge/\">Triage</a> Analyze malware samples free. A state-of-the\u2013art malware analysis sandbox, with all ...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -176,7 +187,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Evasion/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Evasion/",
-            "title": "Evasion",
+            "title": "Resources - Evasion",
             "content_html": "<h1>Evasion</h1>\n<p>Examples mentioned in the slides:</p>\n<ul>\n<li>[Advisory on New Endpoint Detection and Response (EDR) Killer Tool Used by Multiple Ransomware Groups](https:...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -187,7 +198,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Malware%20-%20Personal%20Notes/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Detection/Malware%20-%20Personal%20Notes/",
-            "title": "Malware - Personal Notes",
+            "title": "Extra - Malware analysis notes",
             "content_html": "<h1>Malware - Personal Notes</h1>\n<h2>Windows Executables</h2>\n<p>Windows executables are called <em>PE files</em> and their format conforms to PE/COFF (Portable Executables / Co...</p>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -198,7 +209,7 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Detection/SIEM/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Detection/SIEM/",
-            "title": "SIEM / SOC / Log analysis",
+            "title": "Resources - SIEM and log analysis",
             "content_html": "<h1>SIEM / SOC / Log analysis</h1>\n<h2>SIEM/SOC</h2>\n<ul>\n<li>[99% False Positives: A Qualitative Study of SOC Analysts' Perspectives on Security Alarms](https://www.usenix.or...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
@@ -209,19 +220,8 @@
         {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/",
-            "title": "Attack Economics - Resources",
+            "title": "Resources - Attack economics",
             "content_html": "<h1>Attack Economics - Resources</h1>\n<h2>Automated Attacks</h2>\n<p>Also search for \"worms\" in this website: two major events hit the Internet in 2001, more than 20 years ...</p>",
-            "image": null,
-            "date_modified": "2026-12-17T15:15:58+01:00",
-            "date_published": "2026-12-17T15:15:58+01:00",
-            "authors": [],
-            "tags": null
-        },
-        {
-            "id": "https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/",
-            "url": "https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/",
-            "title": "Defense - Resources",
-            "content_html": "<h1>Defense - Resources</h1>\n<h2>Defense Frameworks</h2>\n<ul>\n<li><a href=\"https://next.d3fend.mitre.org/\">MITRE D3FEND</a>\nA knowledge graph of cybersecurity countermeasures.</li>\n<li>[NIST Cy...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T15:15:58+01:00",
             "date_published": "2026-12-17T15:15:58+01:00",

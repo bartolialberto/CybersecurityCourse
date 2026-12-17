@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Thu, 17 Dec 2026 14:24:17 -0000</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 14:24:17 -0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 15:55:00 -0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:55:00 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,44 @@
     
 
     
+    
+    <item>
+      <title>Topics</title>
+      
+      
+      
+      
+      <description>&lt;h2&gt;Topics:&lt;/h2&gt;
+&lt;h3&gt;MITRE ATT&amp;amp;CK&lt;/h3&gt;
+&lt;p&gt;Attack motivations - MITRE ATT&amp;amp;CK - A few words on other target categories - Understanding MITRE ATT&amp;amp;CK&lt;/p&gt;
+&lt;h3&gt;Malware&lt;/h3&gt;
+&lt;p&gt;Malware ...&lt;/p&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Topics/</link>
+      <pubDate>Thu, 17 Dec 2026 16:54:56 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Topics/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Resources - Initial access</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Initial Access&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://0xdbgman.github.io/posts/initial-access-the-art-of-getting-in/&#34;&gt;Initial Access The Art of Getting In&lt;/a&gt;
+The complete red team guid...&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/</link>
+      <pubDate>Thu, 17 Dec 2026 16:54:56 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Attack%20Techniques/Initial%20Access/</guid>
+      
+    </item>
     
     <item>
       <title>Recent updates</title>
@@ -117,24 +155,6 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Topics</title>
-      
-      
-      
-      
-      <description>&lt;h2&gt;Topics:&lt;/h2&gt;
-&lt;h3&gt;MITRE Attack -  ICS individuals&lt;/h3&gt;
-&lt;h3&gt;Access Control&lt;/h3&gt;
-&lt;p&gt;Security Policy - O.S. Protection (in a nutshell) - Principle of Least Privilege - Te...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Topics/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Topics/</guid>
-      
-    </item>
-    
-    <item>
       <title>List   material</title>
       
       
@@ -208,7 +228,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Access Control - Personal Notes</title>
+      <title>Extra - Personal notes</title>
       
       
       
@@ -225,7 +245,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Access Control - Resources</title>
+      <title>Resources</title>
       
       
       
@@ -250,7 +270,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Saltzer and Schroeder Principles</title>
+      <title>Extra - Saltzer and Schroeder principles</title>
       
       
       
@@ -266,7 +286,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Authentication in Windows</title>
+      <title>Resources</title>
       
       
       
@@ -286,7 +306,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Detection</title>
+      <title>Resources</title>
       
       
       
@@ -305,7 +325,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Evasion</title>
+      <title>Resources - Evasion</title>
       
       
       
@@ -324,7 +344,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Malware - Personal Notes</title>
+      <title>Extra - Malware analysis notes</title>
       
       
       
@@ -341,7 +361,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>SIEM / SOC / Log analysis</title>
+      <title>Resources - SIEM and log analysis</title>
       
       
       
@@ -360,7 +380,7 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
     </item>
     
     <item>
-      <title>Attack Economics - Resources</title>
+      <title>Resources - Attack economics</title>
       
       
       
@@ -373,27 +393,6 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Attack%20Economics%20-%20Resources/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Defense - Resources</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Defense - Resources&lt;/h1&gt;
-&lt;h2&gt;Defense Frameworks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://next.d3fend.mitre.org/&#34;&gt;MITRE D3FEND&lt;/a&gt;
-A knowledge graph of cybersecurity countermeasures.&lt;/li&gt;
-&lt;li&gt;[NIST Cy...&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/</link>
-      <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Economics%20and%20Defense/Defense%20-%20Resources/</guid>
       
     </item>
     
