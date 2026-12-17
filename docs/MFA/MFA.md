@@ -1,6 +1,8 @@
 # Multifactor Authentication (MFA)
 
-## Why MFA
+## MFA: Multifactor Authentication
+
+### Why MFA
 - [All your creds are belong to us!](https://techcommunity.microsoft.com/t5/microsoft-entra-azure-ad-blog/all-your-creds-are-belong-to-us/ba-p/855124) Analysis of MFA impact on password attacks by Microsoft Threat Intelligence.
 - [It's Time to Hang Up on Phone Transports for Authentication](https://techcommunity.microsoft.com/t5/microsoft-entra-azure-ad-blog/it-s-time-to-hang-up-on-phone-transports-for-authentication/ba-p/1751752) Microsoft Threat Intelligence advice: use MFA; do not use smartphones for MFA.
 - [Account takeover prevention rate by challenge type](https://www.youtube.com/watch?v=drfXNB6p6nI&t=133s). A slide summarizing the (estimated) effectiveness of various MFA techniques (challenge type) as a function of the attack type (automated bot, bulk phishing, targeted). It can be seen that security keys are "perfect" even for targeted attacks (i.e., the most sophisticated ones).
@@ -9,34 +11,21 @@
 
 - [How 50% of telco Orange Spain’s traffic got hijacked — a weak password](https://doublepulsar.com/how-50-of-telco-orange-spains-traffic-got-hijacked-a-weak-password-d7cde085b0c5)
 
-## MFA attacks
+### Real-time phishing
 
 Always keep in mind that everything but security keys can be _phished_ (e.g., with specialized proxies like [Evilginx](https://github.com/kgretzky/evilginx2?tab=readme-ov-file)).
+
+## One-Time Passwords (OTP)
 
 - [The Rise of One-Time Password Interception Bots](https://krebsonsecurity.com/2021/09/the-rise-of-one-time-password-interception-bots/)
 - [SIM Swap at Krebs on Security](https://krebsonsecurity.com/?s=sim)
 - [Real-World SS7 Attack — Hackers Are Stealing Money From Bank Accounts](https://thehackernews.com/2017/05/ss7-vulnerability-bank-hacking.html) SMS redirection in the phone network (SS7 vulnerability).
-- [Lapsus$ and SolarWinds hackers both use the same old trick to bypass MFA](https://arstechnica.com/information-technology/2022/03/lapsus-and-solar-winds-hackers-both-use-the-same-old-trick-to-bypass-mfa/) "MFA bombing".
 - [3 Examples of Typical Smishing and Vishing Attacks in 2022](https://www.phonexia.com/blog/3-examples-of-typical-smishing-and-vishing-attacks-in-2022/)
-
-Extremely interesting MFA bypass: Wi-Fi.
-
-- [The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access](https://www.volexity.com/blog/2024/11/22/the-nearest-neighbor-attack-how-a-russian-apt-weaponized-nearby-wi-fi-networks-for-covert-access/). Attacker has passwords for organization O1 but O1 has MFA enabled...Attacker penetrates organization O2 that is in _physical proximity_ of O1, i.e., wireless cells of O1 span over computers in O2. By taking control of a node in O2, the Attacker can authenticate to access points of O1 (for which there is usually no way to enforce MFA).
 
 Misuse of phone number:
 - [FTC fines Twitter $150M for using 2FA info for targeted advertising](https://www.bleepingcomputer.com/news/technology/ftc-fines-twitter-150m-for-using-2fa-info-for-targeted-advertising/)
 
-## Passwordless
-
-- [Passwordless login with passkeys](https://developers.google.com/identity/passkeys) at Google. Less technical description: [So long passwords, thanks for all the phish](https://security.googleblog.com/2023/05/so-long-passwords-thanks-for-all-phish.html).  User experience: [Sign in with a passkey instead of a password](https://support.google.com/accounts/answer/13548313?hl=en).
-- [Google passkeys are a no-brainer. You’ve turned them on, right?](https://arstechnica.com/information-technology/2023/05/passwordless-google-accounts-are-easier-and-more-secure-than-passwords-heres-why/)
-- [Passwordless authentication options for Azure Active Directory Microsoft scenario](https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless) (very complex, as always).
-- [Passkeys vs Security Keys](https://developers.google.com/identity/passkeys) FAQ by Yubico, manufacturer of security keys.
-- [Passkeys.dev](https://passkeys.dev/device-support/) Description of passkey support across browsers and operating systems.
-- [Can Passkeys Replace Passwords: Timely idea faces deployment challenges](https://systemsapproach.org/2024/10/14/can-passkeys-replace-passwords/) An excellent analysis of the practical usability problems in deploying this technology (usability is a _central_ issue in cybersecurity).
-- [Web Authentication and Passkeys](https://security.systemsapproach.org/systems.html#web-authentication-and-passkeys) Concise and straight to the point analysis of passkeys (from "Network security: a systems approach" by Davies).
-
-## Security keys
+## Security Keys
 
 ### What they store
 
@@ -82,3 +71,23 @@ When a security key registers a credential for a website, it essentially “bind
 - Later, when you attempt to authenticate (log in) to that same website, the browser supplies both the key handle (provided by the website, that obtained this handle when the security key was associated with the website) and the current relying party identifier (typically derived from the website’s DNS name). The security key then decrypts or looks up the stored record tied to that key handle to verify that it was indeed registered for that specific domain. If the passed-in identifier doesn’t match the one originally recorded, the security key will refuse to sign the authentication challenge. This mechanism prevents the possibility of credentials being misused on another website.
 
 In summary, while the security key doesn’t “know” the DNS name in a way that a human-readable field would reveal, its internal credential store and the way it processes key handles ensure that only the matching website (specified by its DNS-derived identifier) can successfully invoke the associated private key during an authentication ceremony. This ties each credential securely to its intended relying party, whether that’s referred to as an AppID in U2F or an rpId in WebAuthn.
+
+## Push Notifications
+
+- [Lapsus$ and SolarWinds hackers both use the same old trick to bypass MFA](https://arstechnica.com/information-technology/2022/03/lapsus-and-solar-winds-hackers-both-use-the-same-old-trick-to-bypass-mfa/) "MFA bombing".
+
+## MFA: Limitations
+
+Extremely interesting MFA bypass: Wi-Fi.
+
+- [The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access](https://www.volexity.com/blog/2024/11/22/the-nearest-neighbor-attack-how-a-russian-apt-weaponized-nearby-wi-fi-networks-for-covert-access/). Attacker has passwords for organization O1 but O1 has MFA enabled...Attacker penetrates organization O2 that is in _physical proximity_ of O1, i.e., wireless cells of O1 span over computers in O2. By taking control of a node in O2, the Attacker can authenticate to access points of O1 (for which there is usually no way to enforce MFA).
+
+## Passwordless Login
+
+- [Passwordless login with passkeys](https://developers.google.com/identity/passkeys) at Google. Less technical description: [So long passwords, thanks for all the phish](https://security.googleblog.com/2023/05/so-long-passwords-thanks-for-all-phish.html).  User experience: [Sign in with a passkey instead of a password](https://support.google.com/accounts/answer/13548313?hl=en).
+- [Google passkeys are a no-brainer. You’ve turned them on, right?](https://arstechnica.com/information-technology/2023/05/passwordless-google-accounts-are-easier-and-more-secure-than-passwords-heres-why/)
+- [Passwordless authentication options for Azure Active Directory Microsoft scenario](https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless) (very complex, as always).
+- [Passkeys vs Security Keys](https://developers.google.com/identity/passkeys) FAQ by Yubico, manufacturer of security keys.
+- [Passkeys.dev](https://passkeys.dev/device-support/) Description of passkey support across browsers and operating systems.
+- [Can Passkeys Replace Passwords: Timely idea faces deployment challenges](https://systemsapproach.org/2024/10/14/can-passkeys-replace-passwords/) An excellent analysis of the practical usability problems in deploying this technology (usability is a _central_ issue in cybersecurity).
+- [Web Authentication and Passkeys](https://security.systemsapproach.org/systems.html#web-authentication-and-passkeys) Concise and straight to the point analysis of passkeys (from "Network security: a systems approach" by Davies).

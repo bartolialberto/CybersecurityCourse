@@ -1,6 +1,6 @@
 # Memory Corruption
 
-## General considerations
+## Memory corruption
 
 ### Abandon C and C++!
 
@@ -21,26 +21,36 @@ Need to Take Memory Safe Coding Seriously)](https://www.cisa.gov/case-memory-saf
 - [Memory Safe Languages in Android 13](https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html?m=1) Android 13 is the first Android release where a majority of new code added to the release is in a memory safe language. While correlation doesn’t necessarily mean causation, it’s interesting to note that the percent of vulnerabilities caused by memory safety issues seems to correlate rather closely with the development language that’s used for new code. To date (1/12/2022), there have been zero memory safety vulnerabilities discovered in Android’s Rust code.
 -  [Secure by Design: Google’s Perspective on Memory Safety](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/70477b1d77462cfffc909ca7d7d46d8f749d5642.pdf) (March 2024, mentioned above). Update October 2024: [Safer with Google: Advancing Memory Safety](https://security.googleblog.com/2024/10/safer-with-google-advancing-memory.html).
 
-
-## Technical
-
-### Memory management and function calling
-- [Slides](https://sp23.cs161.org/) and [textbook chapter](https://textbook.cs161.org/memory-safety/x86.html) from Computer Security at Berkeley (CS161)
+## Memory Corruption Vulnerabilities
 
 ### More in depth
+
 - [Slides](https://sp23.cs161.org/) and [textbook chapter](https://textbook.cs161.org/memory-safety/vulnerabilities.html) from **Computer Security at Berkeley (CS161)**. Discusses format string and integer conversion vulnerabilities.
 - [Slides](https://www.cs.ru.nl/E.Poll/ss/) on memory corruption from **Software Security at Radboud University** (prof. Erik Poll). Discusses format string and integer conversion vulnerabilities (as well as many subtle C bugs).
-- A [short video](https://www.youtube.com/watch?v=qpyRz5lkRjE) explaining how to write an exploit for a toy application: a C program (compiled and run without any mitigation) where a password is read with `gets()`. By overflowing the `password` variable, execution flow bypass the password check (**stack smashing, code reuse**; no shellcode is injected). It provides an idea of how to determine the correct address values to overwrite on the return address on the stack. Running this toy example requires disabling stack canary.
 - [Handout Slides](https://www.cl.cam.ac.uk/teaching/2021/Security/materials.html) on **Security from Cambridge University** (2020-2021). Much material on various topics, including memory safety vulnerabilities examples and mitigations.
 - [An Introduction to Exploit Reliability](https://blog.isosceles.com/an-introduction-to-exploit-reliability/) A big consideration when you're writing exploits professionally is exploit reliability: a measure of an exploit's failure rate. If your exploit is 100% reliable, you know it's always going to succeed. If it's 90% reliable, then your exploit will fail in one in ten cases, and so on. Take a look at the CISA KEV database or the CISA/FBI most exploited CVEs list -- _most of the issues listed are not memory corruption vulnerabilities_. Instead, we commonly see logic issues like command injection, path traversal, and deserialization bugs, all of which typically have _extremely high exploit reliability_.
 
+## Memory Management (in a nutshell) Part 2
+
+### Memory management and function calling
+
+- [Slides](https://sp23.cs161.org/) and [textbook chapter](https://textbook.cs161.org/memory-safety/x86.html) from Computer Security at Berkeley (CS161)
+
+## Memory Corruption: Stack Smashing
+
+- A [short video](https://www.youtube.com/watch?v=qpyRz5lkRjE) explaining how to write an exploit for a toy application: a C program (compiled and run without any mitigation) where a password is read with `gets()`. By overflowing the `password` variable, execution flow bypass the password check (**stack smashing, code reuse**; no shellcode is injected). It provides an idea of how to determine the correct address values to overwrite on the return address on the stack. Running this toy example requires disabling stack canary.
+
 ### Some fundamental papers
+
 - [Smashing the stack for fun and for profit](https://inst.eecs.berkeley.edu/~cs161/fa08/papers/stack_smashing.pdf) "the" reference, written in 1996.
 - [Smashing the Stack in the 21st Century](https://thesquareplanet.com/blog/smashing-the-stack-21st-century/) A look from 64-bit architectures (not considering mitigations)
 - [SoK: Eternal war in memory](https://www.google.com/search?q=Sok+Eternal+war+in+memory): a 2014 paper that *"systematizes the current knowledge about various protection techniques by setting up a general model for memory corruption attacks"*. Still very interesting (quite complex).
 - [ASLR Smack & Laugh Reference](https://www.google.com/search?q=ASLR+Smack+%26+Laugh+Reference): a 2008 paper that discusses many exploitation strategies for circumventing ASLR. Still very interesting (quite complex).
 
-## Mitigations
+## Defending against Memory Corruption vulns
+
+### Mitigations
+
 - [Compiler Options Hardening Guide for C and C++](https://best.openssf.org/Compiler-Hardening-Guides/Compiler-Options-Hardening-Guide-for-C-and-C++.html)
 This document is a guide for compiler and linker options that contribute to delivering reliable and secure code using native (or cross) toolchains for C and C++.
 - [Getting the maximum of your C compiler, for security](https://github.com/airbus-seclab/c-compiler-security) This guide is intended to help you determine which flags you should use to compile your C Code using GCC, Clang or MSVC, in order to:
@@ -49,13 +59,10 @@ detect the maximum number of bugs or potential security problems; enable securit
 - [Slides](https://www.cs.ru.nl/E.Poll/ss/) on memory corruption from **Software Security at Radboud University** (prof. Erik Poll). The final part of the slides mentions many more defenses than those in our lectures. Not in depth, but a broad coverage to have an idea.
 - [Use compiler flags for stack protection in GCC and Clang](https://developers.redhat.com/articles/2022/06/02/use-compiler-flags-stack-protection-gcc-and-clang#stack_canary). This article discusses the major stack protection mechanisms in the GNU Compiler Collection (GCC) and Clang, typical attack scenarios, and the compiler's attempts to prevent attacks.
 
-## Software security
+### Software security
 
 - The [Cyber Security Body Of Knowledge](https://www.cybok.org/knowledgebase1_1/) has several high-level documents on many topics in Cybersecurity. Those on _"Software Security"_ and on _"Secure Software Lifecycle"_ may be interesting.
 - The [Software Security](http://www.cs.ru.nl/~erikpoll/ss/) course at Radboud University (prof. Erik Poll) has lot of very interesting material.
-
-
-
 
 ## Appendix - Reverse engineering
 

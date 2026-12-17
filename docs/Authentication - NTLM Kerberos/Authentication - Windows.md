@@ -1,6 +1,6 @@
 # Authentication in Windows
 
-## Windows Protocols
+## Windows Active Directory: Accounts
 
 ### Protocol Specifications
 
@@ -22,22 +22,11 @@ Out of scope, just to have an idea.
 - [Offensive Windows IPC Internals 2: RPC](https://csandker.io/2021/02/21/Offensive-Windows-IPC-2-RPC.html) Explain in detail how Remote Procedure Calls (RPC) works in Windows. An essential issue in many protocols, including _negotiation_ of the authentication protocol (for _downgrading_ to NTLM when MITM).
 - [Downgrade SPNEGO Authentication](https://csandker.io/2018/04/04/SPNEGODown.html) The Windows protocol that client and server use for negotiating authentication, including the reason why a _"use Kerberos"_ offer can be downgraded to _"let's use NTLM"_.
 
-## NTLM Protocol
+## NTLM
 
 - [NT LAN Manager (NTLM) Authentication Protocol](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-nlmp/b38c36ed-2804-4868-a9ff-8dd3182128e4) The original specification by Microsoft. Extremely complex. Too detailed to be useful (unless you are really an expert working on this very specific topic).
 - [LM, NTLM, Net-NTLMv2, oh my!](https://medium.com/@petergombos/lm-ntlm-net-ntlmv2-oh-my-a9b235c58ed4) Some order in the very confusing terminology of Windows hashes: NTLM hash, NT hash,...
 - [Live off the Land and Crack the NTLMSSP Protocol](https://www.mike-gualtieri.com/posts/live-off-the-land-and-crack-the-ntlmssp-protocol) Detailed analysis of the network traffic
-
-
-## Kerberos Protocol
-
-- [Microsoft Kerberos](https://learn.microsoft.com/en-us/windows/win32/secauthn/microsoft-kerberos?redirectedfrom=MSDN) All (i.e., too many) details.
-- [Kerberos tutorial](https://www.kerberos.org/software/tutorial.html#1.5.1) Very clear and compact. More focussed on the non-Windows version.
-- [Kerberos v5 RFC](https://datatracker.ietf.org/doc/html/rfc4120)  All (i.e., too many) details.
-- [Privilege Attribute Certificate (PAC)](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-pac/c38cc307-f3e6-4ed4-8c81-dc550d96223c) Many complex details regarding the PAC contained in tickets.
-- [Abusing Kerberos](https://www.blackhat.com/docs/us-14/materials/us-14-Duckwall-Abusing-Microsoft-Kerberos-Sorry-You-Guys-Don't-Get-It-wp.pdf) Relatively old but still highly relevant for:
-    - Salting in Windows Kerberos vs Standard Kerberos
-    - Golden ticket and ticket validation
 
 ## NTLM Attacks
 
@@ -54,7 +43,6 @@ In practice, there are some tricky limitations regarding what can and what canno
 
 - [Pass The Hash](https://viperone.gitbook.io/pentest-everything/everything/everything-active-directory/lateral-movement/alternate-authentication-material/wip-pass-the-hash) Excellent summary with lot of examples and screenshots based on many different tools. This specific website (Pentest Everything) is _highly recommended_ because it has many parts structured according to MITRE ATT&CK.
 - [Alternative ways to Pass the Hash (PtH)](https://www.n00py.io/2020/12/alternative-ways-to-pass-the-hash-pth/) This is a post on a Windows-focused blog. Very, very good.
-
 
 ### NTLM Relay
 There is a lot of existing material describing techniques and tools for executing NTLM Relay attacks. Such material may be hard to understand when the attack is used as part of a more complex chain, in particular, chains based on advanced Kerberos tricks and/or ACL paths in Active Directory. The links below are generally not based on such complex paths.
@@ -83,7 +71,33 @@ NTLM is _deprecated_. This means that _"it is no longer under active development
 - [Deprecation: What it means in the Windows lifecycle](https://techcommunity.microsoft.com/blog/windows-itpro-blog/deprecation-what-it-means-in-the-windows-lifecycle/4372457)
 - [Killing NTLM is Hard](https://syfuhs.net/killing-ntlm-is-hard) An excellent analysis by Steve Syfuhs (the Manager of Windows Authentication at Microsoft) describing why getting rid of NTLM is much harder than it seems (2021).
 
-## Kerberos attacks
+## Kerberos
+
+- [Microsoft Kerberos](https://learn.microsoft.com/en-us/windows/win32/secauthn/microsoft-kerberos?redirectedfrom=MSDN) All (i.e., too many) details.
+- [Kerberos tutorial](https://www.kerberos.org/software/tutorial.html#1.5.1) Very clear and compact. More focussed on the non-Windows version.
+- [Kerberos v5 RFC](https://datatracker.ietf.org/doc/html/rfc4120)  All (i.e., too many) details.
+- [Privilege Attribute Certificate (PAC)](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-pac/c38cc307-f3e6-4ed4-8c81-dc550d96223c) Many complex details regarding the PAC contained in tickets.
+- [Abusing Kerberos](https://www.blackhat.com/docs/us-14/materials/us-14-Duckwall-Abusing-Microsoft-Kerberos-Sorry-You-Guys-Don't-Get-It-wp.pdf) Relatively old but still highly relevant for:
+    - Salting in Windows Kerberos vs Standard Kerberos
+    - Golden ticket and ticket validation
+
+### Where does a service account store its password?
+
+There is no user typing that password. The technical details are complex, but the basic idea is not.
+
+- At boostrap, a high privilege process (SYSTEM or root) creates server processes and associates them with the appropriate service account based on configuration information. The password of the service password is _not_ needed at this point. Such a password is needed when the service account S asks a TGT(S) in Kerberos, i.e., for authenticating to the KDC.
+- Service passwords are stored in a file that can only be read by a high privilege process (and by the service account itself). This file is usually encrypted.
+- The key for decrypting this file is (derived from) a _master key_ for the entire computer. In Windows this master key is called SYSKEY and it is the one that, in Kerberos, authenticates the computer account to the KDC. The master key is stored in a file that can only be read by a high privilege process. 
+- An attacker with _physical access to the disk_ will be able to extract the master key for the entire computer.
+
+Some technical details are given below, but extracting the basic idea from them is hard.
+
+- [The Keytab File](https://web.mit.edu/kerberos/krb5-1.5/krb5-1.5.4/doc/krb5-install/The-Keytab-File.html) Where service keys are stored in MIT Kerberos.
+- [Windows Authentication and Attacks 101 — Part B](https://medium.com/@browninfosecguy/windows-authentication-and-attacks-101-part-b-e59923697ffb) A description of how to decrypt password hashes from the SAM (SYSKEY is needed).
+- [Windows LSA secrets](https://www.passcape.com/index.php?section=docsys&cmd=details&id=23) LSA secrets is a special protected storage for important data used by the Local Security Authority (LSA) in Windows. LSA is designed for managing a system's local security policy, auditing, authenticating, logging users on to the system, storing private data. Users' and system's sensitive data is stored in secrets. Access to all secret data is available to system only. 
+- [WINDOWS SECRETS EXTRACTION: A SUMMARY](https://www.synacktiv.com/publications/windows-secrets-extraction-a-summary) Post-exploitation in Windows environments often implies **secrets collection**. The collected secrets can be reused for lateral or vertical movement, making them high value assets. Most people already know the LSASS process, but other secrets such as LSA secrets and DPAPI ones could also allow privilege escalation or access to sensitive resources. This article will describe the different types of secrets that can be found within a Windows machine, and public tools that can be used to retrieve them. 
+
+## Kerberos: Password Cracking Attacks
 
 ### Finding good targets
 
@@ -104,19 +118,3 @@ Techniques in the [Discovery](https://attack.mitre.org/tactics/TA0007/) tactic.
 - [Detecting Kerberoasting Activity Part 2 – Creating a Kerberoast Service Account Honeypot](https://adsecurity.org/?p=3513) This post describes how to filter from millions of events (that could be logged at the Domain Controller) to a single one to detect Kerberoasting activity.
 
 Many more Kerberos-based attacks in the section of this website about [Lateral movement](AD Labs and Tools.md).
-
-## Where does a service account store its password?
-
-There is no user typing that password. The technical details are complex, but the basic idea is not.
-
-- At boostrap, a high privilege process (SYSTEM or root) creates server processes and associates them with the appropriate service account based on configuration information. The password of the service password is _not_ needed at this point. Such a password is needed when the service account S asks a TGT(S) in Kerberos, i.e., for authenticating to the KDC.
-- Service passwords are stored in a file that can only be read by a high privilege process (and by the service account itself). This file is usually encrypted.
-- The key for decrypting this file is (derived from) a _master key_ for the entire computer. In Windows this master key is called SYSKEY and it is the one that, in Kerberos, authenticates the computer account to the KDC. The master key is stored in a file that can only be read by a high privilege process. 
-- An attacker with _physical access to the disk_ will be able to extract the master key for the entire computer.
-
-Some technical details are given below, but extracting the basic idea from them is hard.
-
-- [The Keytab File](https://web.mit.edu/kerberos/krb5-1.5/krb5-1.5.4/doc/krb5-install/The-Keytab-File.html) Where service keys are stored in MIT Kerberos.
-- [Windows Authentication and Attacks 101 — Part B](https://medium.com/@browninfosecguy/windows-authentication-and-attacks-101-part-b-e59923697ffb) A description of how to decrypt password hashes from the SAM (SYSKEY is needed).
-- [Windows LSA secrets](https://www.passcape.com/index.php?section=docsys&cmd=details&id=23) LSA secrets is a special protected storage for important data used by the Local Security Authority (LSA) in Windows. LSA is designed for managing a system's local security policy, auditing, authenticating, logging users on to the system, storing private data. Users' and system's sensitive data is stored in secrets. Access to all secret data is available to system only. 
-- [WINDOWS SECRETS EXTRACTION: A SUMMARY](https://www.synacktiv.com/publications/windows-secrets-extraction-a-summary) Post-exploitation in Windows environments often implies **secrets collection**. The collected secrets can be reused for lateral or vertical movement, making them high value assets. Most people already know the LSASS process, but other secrets such as LSA secrets and DPAPI ones could also allow privilege escalation or access to sensitive resources. This article will describe the different types of secrets that can be found within a Windows machine, and public tools that can be used to retrieve them. 

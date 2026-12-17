@@ -3,22 +3,17 @@
 - [Initial Access The Art of Getting In](https://0xdbgman.github.io/posts/initial-access-the-art-of-getting-in/)
 The complete red team guide to Initial Access: Payload Development (DLL Sideloading, Shellcode Loaders, Syscalls), HTML Smuggling, Phishing (QR Code Quishing, Teams Phishing), AitM/MFA Bypass (Evilginx, Device Code Phishing), Password Spraying, Exploiting Public-Facing Applications, Vishing, Physical Access (Rubber Ducky, Bash Bunny), Supply Chain attacks with real-world APT case studies.
 
-## Case Studies
-
 The MITRE ATT&CK website contains a number of real cases where each technique has been used.
 The examples listed here are just a bunch of further examples, particularly interesting because they illustrate all the intrusion steps that followed Initial Access.
 
-- [Exploit Public-Facing Application](https://attack.mitre.org/versions/v13/techniques/T1190/):
+## Initial Access: Phishing
 
-    - [Threat Actors Exploiting Citrix CVE-2023-3519 to Implant Webshells](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-201a)
-    - [Dutch Department of Justice offline after Citrix vulnerability](https://www.techzine.eu/news/security/133163/dutch-department-of-justice-offline-after-citrix-vulnerability/) The Department of Justice shut down all internet connections on Friday morning after a serious security threat. Analysis showed that hackers had probably exploited a vulnerability in Citrix NetScaler, also known as Citrix Bleed 2.
-    - [Nearly 50,000 Cisco firewalls vulnerable to actively exploited flaws](https://www.bleepingcomputer.com/news/security/nearly-50-000-cisco-firewalls-vulnerable-to-actively-exploited-flaws/) (September 2025).
+Just two resources (I am not even trying to provide a link to relevant incidents; I would not know where to start):
 
-- [Valid Accounts](https://attack.mitre.org/versions/v14/techniques/T1078/):
+- [Internet Crime Complaint Center (IC3) - FBI](https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf) Have a look at the annual reports: which is the most prevalent crime type by victim count?
+- ["phishing" search on Computers and Security](https://www.sciencedirect.com/search?qs=phishing&pub=Computers%20%26%20Security&cid=271887) This is a prestigious scientific journal. The list of papers published in the last year suffices to realize that there is still a lot of ongoing research on this seemingly irrelevant topic. Full text available only from internal UniTS network.
 
-    - [Threat Actor Leverages Compromised Account of Former Employee to Access State Government Organization](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-046a)
-    - [The silent heist: cybercriminals use information stealer malware to compromise corporate networks](https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/silent-heist-cybercriminals-use-information-stealer-malware-compromise-corporate-networks) Infostealer malware. Nice publication by the Australian Cybersecurity Centre.
-
+### Case studies
 
 - [Phishing](https://attack.mitre.org/techniques/T1566/):
 
@@ -29,13 +24,6 @@ The examples listed here are just a bunch of further examples, particularly inte
     - [The Curious Case of an Egg-Cellent Resume](https://thedfirreport.com/2024/12/02/the-curious-case-of-an-egg-cellent-resume/) Spearphishing via Service (job application). Zipped attachment contains a `file.lnk` that when clicked executes a shell script. An excellent and easy to read report detailing all the steps of an attack (like all reports by DIFR).
     - [Phishing emails and Docusign electronic signature](https://www.kaspersky.co.uk/blog/docusign-phishing-emails/28302/) Phishers have adopted another trick: they send emails pretending to be from Docusign with a fake link to a document that the recipient must sign.
     - [March 2025 Internal Sophos Phishing Attempt](https://www.sophos.com/en-us/trust/root-cause-analyses/inc-2025-003) A senior Sophos employee (Sophos is one of the leading companies in Cybersecurity defense) received a phishing email containing a fraudulent DocuSign link. The employee clicked the link in the email, and was taken to a fake Office 365 login page, where they entered their credentials. They then received a multi-factor authentication (MFA) challenge – triggered by our legitimate MFA process – and approved it.
-
-## Phishing
-
-Just two resources (I am not even trying to provide a link to relevant incidents; I would not know where to start):
-
-- [Internet Crime Complaint Center (IC3) - FBI](https://www.ic3.gov/Media/PDF/AnnualReport/2022_IC3Report.pdf) Have a look at the annual reports: which is the most prevalent crime type by victim count?
-- ["phishing" search on Computers and Security](https://www.sciencedirect.com/search?qs=phishing&pub=Computers%20%26%20Security&cid=271887) This is a prestigious scientific journal. The list of papers published in the last year suffices to realize that there is still a lot of ongoing research on this seemingly irrelevant topic. Full text available only from internal UniTS network.
 
 ### Phishing tools and services
 
@@ -52,9 +40,17 @@ These are very interesting topics but not part of this course.
 - [Tackling Email Spoofing and Phishing](https://blog.cloudflare.com/tackling-email-spoofing/) High-level description, by Cloudflare.
 - [Trustworthy Email](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf) Technical guide by NIST. In-depth explanation.
 
-## Trusted Relationship
- 
-### Case Studies
+## Initial Access: Exploit Service
+
+- [Exploit Public-Facing Application](https://attack.mitre.org/versions/v13/techniques/T1190/):
+
+    - [Threat Actors Exploiting Citrix CVE-2023-3519 to Implant Webshells](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-201a)
+    - [Dutch Department of Justice offline after Citrix vulnerability](https://www.techzine.eu/news/security/133163/dutch-department-of-justice-offline-after-citrix-vulnerability/) The Department of Justice shut down all internet connections on Friday morning after a serious security threat. Analysis showed that hackers had probably exploited a vulnerability in Citrix NetScaler, also known as Citrix Bleed 2.
+    - [Nearly 50,000 Cisco firewalls vulnerable to actively exploited flaws](https://www.bleepingcomputer.com/news/security/nearly-50-000-cisco-firewalls-vulnerable-to-actively-exploited-flaws/) (September 2025).
+
+## Initial Access: Supply Chain and Trust
+
+### Trusted Relationship - Case studies
 
 Also look at the "Procedure examples" in the [MITRE ATT&CK technique](https://attack.mitre.org/techniques/T1199/).
 
@@ -63,9 +59,7 @@ Also look at the "Procedure examples" in the [MITRE ATT&CK technique](https://at
 - [ConnectWise says nation-state attack targeted multiple ScreenConnect customers](https://therecord.media/connectwise-nation-state-attack-targeted-some-customers)
 - [DragonForce ransomware abuses SimpleHelp in MSP supply chain attack](https://www.bleepingcomputer.com/news/security/dragonforce-ransomware-abuses-simplehelp-in-msp-supply-chain-attack/) (the title mentions supply chain but this is actually a trusted relationship).
 
-## Supply Chain Compromise
-
-### Case Studies
+### Supply Chain Compromise - Case studies
 
 Also look at the References in the [MITRE ATT&CK technique](https://attack.mitre.org/techniques/T1195/) (and their sub-techniques).
 
@@ -75,7 +69,7 @@ A major incident with national security implications.
 
 - [CISA Emergency Directive: Mitigate SolarWinds Orion Code Compromise](https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise)
 - [Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a) Attack description mapped on MITRE ATT&CK.
-- Look at the "Solar Winds" section in the [Defense - Resources](Defense - Resources.md) page of this website.
+- Look at the "SolarWinds" section in the [Major Incidents - Resources](Major Incidents - Resources.md) page of this website.
 
 #### Linux xz compression library
 
@@ -105,7 +99,6 @@ The cryptojacking script was inserted into website codes through BrowseAloud, a 
 
 - [500 Chrome Extensions Caught Stealing Private Data of 1.7 Million Users](https://thehackernews.com/2020/02/chrome-extension-malware.html)
 - [108 malicious Chrome extensions caught stealing Google and Telegram data from 20,000 users](https://www.bitdefender.com/en-us/blog/hotforsecurity/malicious-chrome-extensions-steal-google-telegram-data)
-
 
 #### Software development
 
@@ -147,12 +140,19 @@ The NSA has been covertly implanting interception tools in US servers heading ov
 
 - [Trivy vulnerability scanner breach pushed infostealer via GitHub Actions](https://www.bleepingcomputer.com/news/security/trivy-vulnerability-scanner-breach-pushed-infostealer-via-github-actions/) Threat actors compromised  [Trivy](https://trivy.dev/)'s GitHub build process, swapping the entrypoint.sh in GitHub Actions with a malicious version and publishing trojanized binaries in the Trivy v0.69.4 release, both of which acted as infostealers.
 
-### Defense best practices
+### Supply Chain Compromise - Defense best practices
 
 - [Supply chain security guidance (NCSC, UK)](https://www.ncsc.gov.uk/collection/supply-chain-security) Proposing a series of 12 principles, designed to help you establish effective control and oversight of your supply chain.
 - [Information and Communications Technology Supply Chain Risk Management](https://www.cisa.gov/information-and-communications-technology-supply-chain-risk-management) (CISA)
 
-### Analyses
+### Supply Chain Compromise - Analyses
 
 - [Israel’s Pager Attacks and Supply Chain Vulnerabilities](https://www.schneier.com/blog/archives/2024/09/israels-pager-attacks.html) Bruce Schneier.
 - Who are the maintainers of public software? Who are we trusting?  [Russia-based Yandex employee oversees open-source software approved for DOD use](https://www.nextgov.com/cybersecurity/2025/08/report-russia-based-yandex-employee-oversees-open-source-software-approved-dod-use/407703/) and 
+
+## Initial Access: Valid Accounts
+
+- [Valid Accounts](https://attack.mitre.org/versions/v14/techniques/T1078/):
+
+    - [Threat Actor Leverages Compromised Account of Former Employee to Access State Government Organization](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-046a)
+    - [The silent heist: cybercriminals use information stealer malware to compromise corporate networks](https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/silent-heist-cybercriminals-use-information-stealer-malware-compromise-corporate-networks) Infostealer malware. Nice publication by the Australian Cybersecurity Centre.

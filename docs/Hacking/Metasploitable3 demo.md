@@ -146,7 +146,7 @@ Credentials of all Windows accounts are stored in a portion of secondary storage
 
 Password hashes of Windows accounts may be used for:
 
-- Trying to obtain the corresponding password (see section [Password Cracking](#demo-3--password-cracking) below).
+- Trying to obtain the corresponding password (see section [Password Cracking](#demo-3-password-cracking) below).
 - Impersonating the corresponding users _even without figuring out the respective passwords_ (this topic  is discussed in a later part of this course---MITRE ATT&CK [Pass the Hash](https://attack.mitre.org/techniques/T1550/002/)).
 
 Suggestions:

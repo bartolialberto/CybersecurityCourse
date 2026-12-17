@@ -25,16 +25,16 @@ non committa i sorgenti. `mkdocs build --strict` deve restare pulito.
   secondo le sezioni del mazzo.
 - Numerazione e ordine stanno nei `.pages`, non nei nomi di cartella: gli URL
   restano stabili quando si riordina. Non rinominare le cartelle.
+- Sezioni *dentro* le pagine di risorse allineate ai nomi delle sezioni dei
+  pptx (come `Approfondimenti.md` nel sito di Reti), per tutti gli argomenti.
+  Criterio: `##` = sezione del mazzo, nell'ordine del mazzo, solo se c'è
+  materiale; temi più fini in `###`; i testi si spostano senza modificarli.
+  Il mazzo 800 non ha sezioni PowerPoint: i nomi sono quelli delle slide
+  divisorie, uguali a quelli in `Topics.md`.
 
 ## Da fare
 
-- Allineare le sezioni *dentro* le pagine di risorse ai nomi delle sezioni dei
-  pptx (come `Approfondimenti.md` nel sito di Reti). Scelta editoriale: quale
-  riferimento va sotto quale sezione. Non ancora fatta per nessun argomento.
-- `Threat Model` (mazzo 350) non ha cartella: manca il materiale. Compare in
-  `Topics.md`.
-- `docs/list - material.md` è un elenco di link senza titolo; valutare se
-  escluderlo da feed e navigazione.
+- Rivedere le collocazioni e i punti aperti elencati in `TOCHECK.md`.
 - In `docs/AI Publishing/.pages` solo `AI Publishing.md` è in navigazione; le
   altre tre pagine si raggiungono dai link interni.
 
