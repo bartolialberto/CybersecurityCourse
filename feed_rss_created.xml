@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sat, 19 Dec 2026 19:51:59 -0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 19:51:59 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 20:32:03 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:32:03 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -76,10 +76,10 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       <description>&lt;h1&gt;The Course&lt;/h1&gt;
 &lt;div class=&#34;grid&#34; markdown&gt;
 
-&lt;details class=&#34;card&#34; markdown&gt;
+&lt;details class=&#34;card&#34; name=&#34;cards&#34; markdown&gt;
 &lt;summary&gt;&lt;b&gt;About this course&lt;/b&gt;&lt;/summary&gt;
 
-**Look** at this [very concise descri...</description>
+**Look** at this [very c...</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_created.xml">Cybersecurity Course - University of Trieste</source>
@@ -130,11 +130,12 @@ automatically from the revision history, so it reflects actual edi...&lt;/p&gt;<
       
       
       
-      <description>&lt;h2&gt;Topics:&lt;/h2&gt;
-&lt;h3&gt;MITRE ATT&amp;amp;CK&lt;/h3&gt;
-&lt;p&gt;Attack motivations - MITRE ATT&amp;amp;CK - A few words on other target categories - Understanding MITRE ATT&amp;amp;CK&lt;/p&gt;
-&lt;h3&gt;Malware&lt;/h3&gt;
-&lt;p&gt;Malware ...&lt;/p&gt;</description>
+      <description>&lt;h1&gt;Topics&lt;/h1&gt;
+&lt;h2&gt;MITRE ATT&amp;amp;CK&lt;/h2&gt;
+&lt;div class=&#34;topics&#34; markdown&gt;
+
+&lt;details class=&#34;topic&#34; name=&#34;topics&#34; markdown&gt;
+&lt;summary&gt;&lt;b&gt;Attacks - MITRE Attack&lt;/b&gt; &lt;span class=&#34;...</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/Topics/</link>
       <pubDate>Thu, 17 Dec 2026 15:15:58 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_created.xml">Cybersecurity Course - University of Trieste</source>

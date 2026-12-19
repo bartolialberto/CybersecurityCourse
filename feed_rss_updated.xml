@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sat, 19 Dec 2026 19:51:59 -0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 19:51:59 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 20:32:03 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:32:03 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -40,15 +40,35 @@
       <description>&lt;h1&gt;The Course&lt;/h1&gt;
 &lt;div class=&#34;grid&#34; markdown&gt;
 
-&lt;details class=&#34;card&#34; markdown&gt;
+&lt;details class=&#34;card&#34; name=&#34;cards&#34; markdown&gt;
 &lt;summary&gt;&lt;b&gt;About this course&lt;/b&gt;&lt;/summary&gt;
 
-**Look** at this [very concise descri...</description>
+**Look** at this [very c...</description>
       <link>https://bartolialberto.github.io/CybersecurityCourse/</link>
-      <pubDate>Sat, 19 Dec 2026 20:51:51 +0100</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:31:56 +0100</pubDate>
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Topics</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;Topics&lt;/h1&gt;
+&lt;h2&gt;MITRE ATT&amp;amp;CK&lt;/h2&gt;
+&lt;div class=&#34;topics&#34; markdown&gt;
+
+&lt;details class=&#34;topic&#34; name=&#34;topics&#34; markdown&gt;
+&lt;summary&gt;&lt;b&gt;Attacks - MITRE Attack&lt;/b&gt; &lt;span class=&#34;...</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/Topics/</link>
+      <pubDate>Sat, 19 Dec 2026 21:31:56 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Topics/</guid>
       
     </item>
     
@@ -384,23 +404,6 @@ A knowledge graph o...&lt;/li&gt;
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/MFA/MFA/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Resources - Execution and infection</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Execution and Other Tactics&lt;/h1&gt;
-&lt;h2&gt;Reverse shells&lt;/h2&gt;
-&lt;p&gt;This is a &#34;concept&#34; not mapped easily on MITRE ATT&amp;amp;CK Techniques. Essentially, it is a specific form of mal...&lt;/p&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/</link>
-      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/</guid>
       
     </item>
     

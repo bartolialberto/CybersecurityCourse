@@ -582,3 +582,120 @@ body,
 .md-typeset .grid > details.card > summary .twemoji {
   color: var(--card-icon-color);
 }
+
+/* ---------- Topics page ------------------------------------------------ */
+/*
+   Each slide deck is a <details class="topic" markdown> inside a
+   <div class="topics" markdown>: same look as the home-page cards, with
+   small badges in the header and the forms as buttons ("chips").
+*/
+.md-typeset .topics > details.topic {
+  background-color: transparent;
+  border: .05rem solid var(--md-primary-fg-color);
+  border-radius: .4rem;
+  overflow: hidden;
+  box-shadow: none;
+  font-size: inherit;
+  margin: 0 0 .6rem;
+  padding: 0 1rem;
+}
+.md-typeset .topics > details.topic:focus-within {
+  box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+}
+.md-typeset .topics > details.topic > summary {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+  margin: 0 -1rem;
+  padding: .7rem 2rem .7rem 1rem;
+}
+.md-typeset .topics > details.topic > summary::before {
+  display: none;
+}
+.md-typeset .topics > details.topic > summary::after {
+  background-color: var(--md-primary-fg-color);
+  right: .6rem;
+  top: .75rem;
+}
+.md-typeset .topics > details.topic > :last-child {
+  margin-bottom: 1rem;
+}
+
+/* Header badges: number of sections, slides, forms */
+.md-typeset .topic .badge {
+  display: inline-block;
+  margin-left: .4rem;
+  padding: 0 .5rem;
+  border-radius: 999px;
+  font-size: .62rem;
+  font-weight: 500;
+  line-height: 1.6;
+  vertical-align: .1em;
+  color: var(--muted);
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--card-border);
+}
+.md-typeset .topic .badge-colab {
+  color: var(--md-typeset-a-color);
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+}
+
+/* Small titles of the blocks inside a card (Sections, Resources, Quiz) */
+.md-typeset .topic .material-label {
+  margin: 1.1rem 0 .4rem;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Number of slides next to each section */
+.md-typeset .topic .slides {
+  margin-left: .3rem;
+  font-size: .68rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* Forms as buttons */
+.md-typeset .topic a.chip {
+  display: inline-block;
+  margin: .15rem .3rem .15rem 0;
+  padding: .15rem .75rem;
+  border-radius: 999px;
+  font-size: .7rem;
+  font-weight: 600;
+  border: 1px solid var(--md-primary-fg-color);
+  background: color-mix(in srgb, var(--md-primary-fg-color) 6%, transparent);
+  background-image: none;          /* no animated underline */
+  transition: background-color .15s, color .15s;
+}
+.md-typeset .topic a.chip:hover,
+.md-typeset .topic a.chip:focus {
+  background-color: var(--md-primary-fg-color);
+  color: #fff;
+}
+.md-typeset .topic a.chip::after {
+  display: none;                   /* no external-link marker */
+}
+/* Colab: filled button, to tell it apart from the forms */
+.md-typeset .topic a.chip-colab {
+  background-color: var(--md-primary-fg-color);
+  color: #fff;
+}
+.md-typeset .topic a.chip-colab:hover,
+.md-typeset .topic a.chip-colab:focus {
+  background-color: var(--md-primary-fg-color--dark);
+}
+.md-typeset .topic .series {
+  display: inline-block;
+  min-width: 3.6rem;
+  font-size: .68rem;
+  color: var(--muted);
+}
+.md-typeset .topic .series + a.chip,
+.md-typeset .topic p:has(> .series) {
+  margin-top: 0;
+}
+.md-typeset .topic p:has(> .series) {
+  margin-bottom: .2rem;
+}

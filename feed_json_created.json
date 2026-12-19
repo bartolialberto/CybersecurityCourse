@@ -34,9 +34,9 @@
             "id": "https://bartolialberto.github.io/CybersecurityCourse/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/",
             "title": "Home",
-            "content_html": "<h1>The Course</h1>\n<div class=\"grid\" markdown>\n\n<details class=\"card\" markdown>\n<summary><b>About this course</b></summary>\n\n**Look** at this [very concise descri...",
+            "content_html": "<h1>The Course</h1>\n<div class=\"grid\" markdown>\n\n<details class=\"card\" name=\"cards\" markdown>\n<summary><b>About this course</b></summary>\n\n**Look** at this [very c...",
             "image": null,
-            "date_modified": "2026-12-19T20:51:51+01:00",
+            "date_modified": "2026-12-19T21:31:56+01:00",
             "date_published": "2026-12-17T15:15:58+01:00",
             "authors": [],
             "tags": null
@@ -67,9 +67,9 @@
             "id": "https://bartolialberto.github.io/CybersecurityCourse/Topics/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Topics/",
             "title": "Topics",
-            "content_html": "<h2>Topics:</h2>\n<h3>MITRE ATT&amp;CK</h3>\n<p>Attack motivations - MITRE ATT&amp;CK - A few words on other target categories - Understanding MITRE ATT&amp;CK</p>\n<h3>Malware</h3>\n<p>Malware ...</p>",
+            "content_html": "<h1>Topics</h1>\n<h2>MITRE ATT&amp;CK</h2>\n<div class=\"topics\" markdown>\n\n<details class=\"topic\" name=\"topics\" markdown>\n<summary><b>Attacks - MITRE Attack</b> <span class=\"...",
             "image": null,
-            "date_modified": "2026-12-17T16:54:56+01:00",
+            "date_modified": "2026-12-19T21:31:56+01:00",
             "date_published": "2026-12-17T15:15:58+01:00",
             "authors": [],
             "tags": null
