@@ -52,6 +52,14 @@ non committa i sorgenti. `mkdocs build --strict` deve restare pulito.
   AI Publishing) restano pubblicate agli stessi URL ma si raggiungono dalle
   schede. Una nuova pagina fuori dagli argomenti va collegata da una scheda.
   `list - material.md` non è collegata da nessuna parte.
+- `Topics.md` a schede, come la pagina Argomenti del sito di Reti: titoli `##`
+  = gruppi del menu, una scheda `<details class="topic" markdown>` per ogni
+  pptx di `Cybersecurity/2026`. Ogni scheda: riassunto (5 punti, scritto
+  dalle slide), sezioni del mazzo con numero di slide e link alla sezione
+  omonima delle pagine di risorse, form di "Tests and open questions".
+  La prima scheda di ogni gruppo elenca le pagine di risorse del gruppo.
+  Il mazzo 800 non ha sezioni PowerPoint: le sezioni sono le slide divisorie.
+  La pagina ora si modifica a mano.
 
 ## Da fare
 

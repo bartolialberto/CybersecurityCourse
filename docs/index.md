@@ -2,7 +2,7 @@
 
 <div class="grid" markdown>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>About this course</b></summary>
 
 **Look** at this [very concise description](https://docs.google.com/presentation/d/1XXUMTCk8gDkflHa5pQNrWbDpElZLLX0t1apX9d3FDFc/edit?usp=sharing) **carefully**.
@@ -11,7 +11,7 @@ The topics are listed in [this page](Topics.md); each topic has its own section 
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Exam and slides</b></summary>
 
 Exam and slides: see [my personal website](https://bartoli.inginf.units.it/didattica/cybersecurity).
@@ -20,7 +20,7 @@ The slides are all that is needed for the exam.
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>How to use this website</b></summary>
 
 This website contains a curated set of references.
@@ -35,7 +35,7 @@ In many cases I do not understand everything either.
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Self-assessment</b></summary>
 
 [Tests and open questions](Test.md): anonymous Google Forms on a subset of the topics. Quizzes help you check your understanding; open questions are similar to those of the exam.
@@ -44,7 +44,7 @@ In many cases I do not understand everything either.
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Labs</b></summary>
 
 Hands-on material, for those who want to try things in practice.
@@ -61,7 +61,7 @@ Hands-on material, for those who want to try things in practice.
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Student projects</b></summary>
 
 [Demo requirements](Student%20Projects/Requirements.md)
@@ -70,7 +70,7 @@ Projects of past years: [2024-2025](Student%20Projects/2024-2025.md), [2023-2024
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>AI tools</b></summary>
 
 [ChatGPT](ChatGPT.md): how to use an LLM to understand commands, code and technical documents, and its limits.
@@ -79,7 +79,7 @@ Projects of past years: [2024-2025](Student%20Projects/2024-2025.md), [2023-2024
 
 </details>
 
-<details class="card" markdown>
+<details class="card" name="cards" markdown>
 <summary><b>Recent updates</b></summary>
 
 [Recent updates](Recent%20updates.md): the pages that changed most recently.
