@@ -9,6 +9,17 @@
     "language": "en",
     "items": [
         {
+            "id": "https://bartolialberto.github.io/CybersecurityCourse/",
+            "url": "https://bartolialberto.github.io/CybersecurityCourse/",
+            "title": "Home",
+            "content_html": "<h1>The Course</h1>\n<div class=\"grid\" markdown>\n\n<details class=\"card\" markdown>\n<summary><b>About this course</b></summary>\n\n**Look** at this [very concise descri...",
+            "image": null,
+            "date_modified": "2026-12-19T20:51:51+01:00",
+            "date_published": "2026-12-17T15:15:58+01:00",
+            "authors": [],
+            "tags": null
+        },
+        {
             "id": "https://bartolialberto.github.io/CybersecurityCourse/ChatGPT/",
             "url": "https://bartolialberto.github.io/CybersecurityCourse/ChatGPT/",
             "title": "ChatGPT",
@@ -211,17 +222,6 @@
             "url": "https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/",
             "title": "Resources - Execution and infection",
             "content_html": "<h1>Execution and Other Tactics</h1>\n<h2>Reverse shells</h2>\n<p>This is a \"concept\" not mapped easily on MITRE ATT&amp;CK Techniques. Essentially, it is a specific form of mal...</p>",
-            "image": null,
-            "date_modified": "2026-12-17T17:51:48+01:00",
-            "date_published": "2026-12-17T15:15:58+01:00",
-            "authors": [],
-            "tags": null
-        },
-        {
-            "id": "https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/",
-            "url": "https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/",
-            "title": "Resources",
-            "content_html": "<h1>Memory Corruption</h1>\n<h2>Memory corruption</h2>\n<h3>Abandon C and C++!</h3>\n<ul>\n<li>[The Urgent Need for Memory Safety in Software Products](https://www.cisa.gov/news-event...</li>\n</ul>",
             "image": null,
             "date_modified": "2026-12-17T17:51:48+01:00",
             "date_published": "2026-12-17T15:15:58+01:00",

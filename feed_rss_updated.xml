@@ -13,8 +13,8 @@
     <language>en</language>
 
     
-    <pubDate>Sat, 19 Dec 2026 17:34:08 -0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 17:34:08 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 19:51:59 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:51:59 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,27 @@
     
 
     
+    
+    <item>
+      <title>Home</title>
+      
+      
+      
+      
+      <description>&lt;h1&gt;The Course&lt;/h1&gt;
+&lt;div class=&#34;grid&#34; markdown&gt;
+
+&lt;details class=&#34;card&#34; markdown&gt;
+&lt;summary&gt;&lt;b&gt;About this course&lt;/b&gt;&lt;/summary&gt;
+
+**Look** at this [very concise descri...</description>
+      <link>https://bartolialberto.github.io/CybersecurityCourse/</link>
+      <pubDate>Sat, 19 Dec 2026 20:51:51 +0100</pubDate>
+      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
+      
+      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/</guid>
+      
+    </item>
     
     <item>
       <title>ChatGPT</title>
@@ -380,26 +401,6 @@ A knowledge graph o...&lt;/li&gt;
       <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
       
       <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Malware/Execution%20and%20other%20tactics/</guid>
-      
-    </item>
-    
-    <item>
-      <title>Resources</title>
-      
-      
-      
-      
-      <description>&lt;h1&gt;Memory Corruption&lt;/h1&gt;
-&lt;h2&gt;Memory corruption&lt;/h2&gt;
-&lt;h3&gt;Abandon C and C++!&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;[The Urgent Need for Memory Safety in Software Products](https://www.cisa.gov/news-event...&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <link>https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/</link>
-      <pubDate>Thu, 17 Dec 2026 17:51:48 +0100</pubDate>
-      <source url="https://bartolialberto.github.io/CybersecurityCourse/feed_rss_updated.xml">Cybersecurity Course - University of Trieste</source>
-      
-      <guid isPermaLink="true">https://bartolialberto.github.io/CybersecurityCourse/Memory%20Corruption/Resources%20-%20Memory%20corruption_/</guid>
       
     </item>
     
