@@ -39,6 +39,20 @@ non committa i sorgenti. `mkdocs build --strict` deve restare pulito.
   `hooks/recent_changes.py` scrive link relativi alla pagina che ospita
   l'elenco. I nuovi link vanno scritti relativi al file.
 
+- Stile grafico allineato al sito di Reti di Calcolatori (`docs/css/custom.css`,
+  `docs/js/link-cards.js`, `docs/js/reset-nav.js`), ma con un solo schema
+  scuro a grigi neutri invece del chiaro/scuro: niente pulsante di cambio
+  tema. I colori stanno tutti nelle variabili in cima a `custom.css`.
+  `link-cards.js` si aggancia a `document$` perché il sito usa
+  `navigation.instant`.
+- Home page a schede (`<details class="card" markdown>` in una griglia a una
+  colonna), come nel sito di Reti. Il menu contiene solo Home e i 13
+  argomenti: il `.pages` della radice non ha più `...`, quindi le altre
+  pagine (Topics, Recent updates, Test, Labs, Student Projects, ChatGPT,
+  AI Publishing) restano pubblicate agli stessi URL ma si raggiungono dalle
+  schede. Una nuova pagina fuori dagli argomenti va collegata da una scheda.
+  `list - material.md` non è collegata da nessuna parte.
+
 ## Da fare
 
 - Rivedere le collocazioni e i punti aperti elencati in `TOCHECK.md`.

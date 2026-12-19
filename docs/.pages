@@ -1,7 +1,9 @@
+# The menu lists only the home page and the course topics.
+# Every other page (Topics, Recent updates, Tests, Labs, Student Projects,
+# ChatGPT, AI Publishing) is still built and is reached from the cards on
+# the home page. Without "..." here, unlisted pages stay out of the menu.
 nav:
-    - index.md
-    - Topics.md
-    - Recent updates.md
+    - Home: index.md
     - '1 - MITRE ATT&CK': MITRE ATTACK
     - '2 - Malware': Malware
     - '3 - Hacking': Hacking
@@ -15,7 +17,3 @@ nav:
     - '11 - Vulnerabilities': Vulnerabilities
     - '12 - Memory Corruption': Memory Corruption
     - '13 - Economics and Defense': Economics and Defense
-    - 'Labs': Labs
-    - 'Student Projects': Student Projects
-    - 'AI Publishing - Experiments': AI Publishing
-    - ...

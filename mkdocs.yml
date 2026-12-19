@@ -41,16 +41,38 @@ markdown_extensions:
   - pymdownx.inlinehilite
   - pymdownx.snippets
   - pymdownx.superfences
+  # Raw HTML blocks with Markdown inside (<div class="grid" markdown>) and
+  # collapsible <details> cards, styled in docs/css/custom.css.
+  - attr_list
+  - md_in_html
+  - pymdownx.details
 
 theme:
   name: material
-  palette:
-    scheme: slate
-    primary: orange
   logo:
     bernabeu small.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  # A single dark grey scheme: the colours are defined in docs/css/custom.css
+  # (primary/accent: custom), so there is no light/dark toggle.
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
   features:
     - search.suggest
     - search.highlight
     - navigation.instant
     - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - content.code.copy
+
+extra_css:
+  - css/custom.css
+
+extra_javascript:
+  - js/reset-nav.js
+  - js/link-cards.js
