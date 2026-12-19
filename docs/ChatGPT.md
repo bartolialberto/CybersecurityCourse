@@ -36,7 +36,7 @@ You type a sentence and get a "polished" version of that sentence, (usually) gra
 
 As usual, _there is no guarantee that the answer will be correct_, i.e. _always_ check the meaning of the suggested sentence; sometimes it may be slightly different from what you actually mean.
 
-You should _definitely_ start using these tools (e.g. to improve [your report](Requirements.md)).
+You should _definitely_ start using these tools (e.g. to improve [your report](Student%20Projects/Requirements.md)).
 
 ## "Can I ask ChatGPT (or any other LLM) to write my report?"
 

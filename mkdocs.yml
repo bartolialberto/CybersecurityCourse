@@ -21,7 +21,6 @@ hooks:
 plugins:
   - search
   - awesome-pages
-  - autolinks
   # RSS and JSON feeds. Dates come from the git history.
   # default_timezone must match the local time of the commits:
   # the plugin converts git timestamps with datetime.fromtimestamp(),

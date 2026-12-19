@@ -33,5 +33,5 @@ A collection of write-ups and walkthroughs of my adventures on Hack the Box.
 Too many to list. However:
 
 - [Google Hack Search](https://github.com/Print3M/Google-Hack-Search)
-- The pages on this website related to [AD Attack Paths](AD Attack Paths.md) and to [AD Labs and Tools](AD Labs and Tools.md).
+- The pages on this website related to [AD Attack Paths](../Lateral%20Movement/AD%20Attack%20Paths.md) and to [AD Labs and Tools](../Lateral%20Movement/AD%20Labs%20and%20Tools.md).
 - [Web applications penetration testing](https://github.com/xalgord/Massive-Web-Application-Penetration-Testing-Bug-Bounty-Notes)

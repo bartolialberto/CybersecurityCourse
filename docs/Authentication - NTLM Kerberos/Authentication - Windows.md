@@ -12,7 +12,7 @@
 
 ### Active Directory (AD)
 
-- See LDAP and Active Directory in the [Access Control section](Resources - Access Control.md)
+- See LDAP and Active Directory in the [Access Control section](../Access%20Control/Resources%20-%20Access%20Control.md)
 
 ### Authentication Negotiation
 
@@ -51,7 +51,7 @@ There is a lot of existing material describing techniques and tools for executin
 - [The Renaissance of NTLM Relay Attacks: Everything You Need to Know](https://posts.specterops.io/the-renaissance-of-ntlm-relay-attacks-everything-you-need-to-know-abfc3677c34e) By SpecterOps, April 2025.
 - [I’M BRINGING RELAYING BACK: A COMPREHENSIVE GUIDE ON RELAYING ANNO 2022](https://www.trustedsec.com/blog/a-comprehensive-guide-on-relaying-anno-2022/)
 - [Relaying Everything: Coercing Authentications Episode 1 – MSSQL](https://0xdeaddood.rocks/2023/02/28/relaying-everything-coercing-authentications-episode-1-mssql/)
--  Other relaying examples in the section of this website about [Lateral movement](AD Labs and Tools.md).
+-  Other relaying examples in the section of this website about [Lateral movement](../Lateral%20Movement/AD%20Labs%20and%20Tools.md).
 
 ### NTLM Relay + Coerced authentication in Outlook
 - [Microsoft fixes Outlook zero-day used by Russian hackers since April 2022](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-outlook-zero-day-used-by-russian-hackers-since-april-2022/)
@@ -117,4 +117,4 @@ Techniques in the [Discovery](https://attack.mitre.org/tactics/TA0007/) tactic.
 
 - [Detecting Kerberoasting Activity Part 2 – Creating a Kerberoast Service Account Honeypot](https://adsecurity.org/?p=3513) This post describes how to filter from millions of events (that could be logged at the Domain Controller) to a single one to detect Kerberoasting activity.
 
-Many more Kerberos-based attacks in the section of this website about [Lateral movement](AD Labs and Tools.md).
+Many more Kerberos-based attacks in the section of this website about [Lateral movement](../Lateral%20Movement/AD%20Labs%20and%20Tools.md).

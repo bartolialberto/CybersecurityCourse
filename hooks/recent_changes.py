@@ -7,6 +7,7 @@ To keep a folder out of the list, add its path prefix to EXCLUDE_PREFIXES
 (the RSS feed has its own setting, 'match_path' in mkdocs.yml).
 """
 
+import posixpath
 import subprocess
 from pathlib import Path
 
@@ -90,6 +91,9 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
         section = src_uri.split("/")[0] if "/" in src_uri else ""
         title = _title_for(abs_path, src_uri)
         label = f"{section} — {title}" if section else title
-        lines.append(f"- **{stamp[:10]}** · [{label}](<{src_uri}>)")
+        # link relative to the page that hosts the list (no autolinks needed)
+        here = posixpath.dirname(page.file.src_uri.replace("\\", "/"))
+        href = posixpath.relpath(src_uri, here or ".")
+        lines.append(f"- **{stamp[:10]}** · [{label}](<{href}>)")
 
     return markdown.replace(MARKER, "\n".join(lines))

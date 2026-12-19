@@ -32,7 +32,7 @@ Infographics break out the most successful techniques for each tactic and includ
 
 ## Understanding MITRE ATT&CK
 
-- [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) Web-based tool for annotating and exploring ATT&CK matrices. It can be used to visualize defensive coverage, red/blue team planning, the frequency of detected techniques, and more. Linked to the official database (but search results for Threat Groups, Software etc are not perfectly aligned with those on the official site). [Video tutorial](https://www.youtube.com/watch?v=e_mHhCNf8o0&t=1111s). See also [my lab notes](MITRE_ATTACK_Navigator.md).
+- [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) Web-based tool for annotating and exploring ATT&CK matrices. It can be used to visualize defensive coverage, red/blue team planning, the frequency of detected techniques, and more. Linked to the official database (but search results for Threat Groups, Software etc are not perfectly aligned with those on the official site). [Video tutorial](https://www.youtube.com/watch?v=e_mHhCNf8o0&t=1111s). See also [my lab notes](../Labs/MITRE_ATTACK_Navigator.md).
 
 ### Automated mappings to MITRE ATT&CK
 

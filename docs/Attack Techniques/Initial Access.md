@@ -69,7 +69,7 @@ A major incident with national security implications.
 
 - [CISA Emergency Directive: Mitigate SolarWinds Orion Code Compromise](https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise)
 - [Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a) Attack description mapped on MITRE ATT&CK.
-- Look at the "SolarWinds" section in the [Major Incidents - Resources](Major Incidents - Resources.md) page of this website.
+- Look at the "SolarWinds" section in the [Major Incidents - Resources](../Economics%20and%20Defense/Major%20Incidents%20-%20Resources.md) page of this website.
 
 #### Linux xz compression library
 

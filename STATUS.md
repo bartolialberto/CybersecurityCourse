@@ -32,6 +32,13 @@ non committa i sorgenti. `mkdocs build --strict` deve restare pulito.
   Il mazzo 800 non ha sezioni PowerPoint: i nomi sono quelli delle slide
   divisorie, uguali a quelli in `Topics.md`.
 
+## Modifiche del 19 dicembre 2026
+
+- Rimosso il plugin `autolinks`: i 14 link che ne dipendevano (in 11 pagine)
+  ora sono percorsi relativi al file che li contiene.
+  `hooks/recent_changes.py` scrive link relativi alla pagina che ospita
+  l'elenco. I nuovi link vanno scritti relativi al file.
+
 ## Da fare
 
 - Rivedere le collocazioni e i punti aperti elencati in `TOCHECK.md`.

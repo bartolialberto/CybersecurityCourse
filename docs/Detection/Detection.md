@@ -68,7 +68,7 @@ Scientific papers that assess usage and effectiveness of threat intelligence ser
 
 ### Malware analysis platforms
 
-- [Triage](https://tria.ge/) Analyze malware samples free. A state-of-the–art malware analysis sandbox, with all the features you need. [This](https://tria.ge/240122-wm8t9sbgfq) is an example analysis of cryptominer for Linux (see [Automated Malware Analysis](Automated Malware Analysis.md) for an introduction to the Triage platform).
+- [Triage](https://tria.ge/) Analyze malware samples free. A state-of-the–art malware analysis sandbox, with all the features you need. [This](https://tria.ge/240122-wm8t9sbgfq) is an example analysis of cryptominer for Linux (see [Automated Malware Analysis](../Labs/Automated%20Malware%20Analysis.md) for an introduction to the Triage platform).
 - [Any.run](https://any.run/) Interactive malware analysis.
 - [Virustotal](https://www.virustotal.com/gui/home/upload) Analyse suspicious files, domains, IPs and URLs.
 - [MobSF](https://mobsf.live/) Specialized for mobile apps. Still in beta ([Github repo](https://github.com/MobSF/Mobile-Security-Framework-MobSF)). 
